@@ -20,16 +20,6 @@
     "lng": -84.4059064
   },
   {
-    "name": "Little Sparrow",
-    "cuisine": "American",
-    "neighborhood": "West Midtown",
-    "city": "Atlanta",
-    "description": "Helmed by Executive Chef Bob Ryan, Little Sparrow is a chic neighborhood spot from restaurateur Ford Fry. Inspired by Parisian bistros and Brooklyn’s favorite taverns, Little Sparrow's indulgent menu presents timeless Brasserie classics and delicious, seasonal fare. Dinner is framed by a top-flight cocktail program and a superbly curated wine list, as well as tableside service meant to make every guest feel pampered.",
-    "url": "https://www.opentable.com/r/little-sparrow-atlanta",
-    "lat": 33.7737139,
-    "lng": -84.4059064
-  },
-  {
     "name": "Canoe",
     "cuisine": "American",
     "neighborhood": "Vinings",
@@ -38,6 +28,16 @@
     "url": "https://www.opentable.com/r/canoe-atlanta",
     "lat": 33.8613705,
     "lng": -84.4677574
+  },
+  {
+    "name": "Little Sparrow",
+    "cuisine": "American",
+    "neighborhood": "West Midtown",
+    "city": "Atlanta",
+    "description": "Helmed by Executive Chef Bob Ryan, Little Sparrow is a chic neighborhood spot from restaurateur Ford Fry. Inspired by Parisian bistros and Brooklyn’s favorite taverns, Little Sparrow's indulgent menu presents timeless Brasserie classics and delicious, seasonal fare. Dinner is framed by a top-flight cocktail program and a superbly curated wine list, as well as tableside service meant to make every guest feel pampered.",
+    "url": "https://www.opentable.com/r/little-sparrow-atlanta",
+    "lat": 33.7737139,
+    "lng": -84.4059064
   },
   {
     "name": "Füm",
@@ -100,16 +100,6 @@
     "lng": -97.7447642
   },
   {
-    "name": "Hestia",
-    "cuisine": "Contemporary American",
-    "neighborhood": "Downtown",
-    "city": "Austin",
-    "description": "Hestia is downtown Austin's Michelin-starred live fire restaurant. A custom 20-foot hearth anchors the dining room and nearly every dish is shaped by flame. Choose from a 12-course tasting menu or à la carte. The wine program features 400 bottles with iconic producers and has been awarded the Wine Spectator Best of Award of Excellence since 2023.  Our sommeliers are on the floor every night to guide you. We accept reservations 60 days in advance. For parties over 6, please email us at info@hestiaaustin.com. Private dining and full buyouts available for groups.",
-    "url": "https://www.opentable.com/r/hestia-austin-2",
-    "lat": 30.2668723,
-    "lng": -97.7500637
-  },
-  {
     "name": "Suerte",
     "cuisine": "Contemporary Mexican",
     "neighborhood": "East Austin",
@@ -118,6 +108,16 @@
     "url": "https://www.opentable.com/r/suerte-austin",
     "lat": 30.2622563,
     "lng": -97.723252
+  },
+  {
+    "name": "Hestia",
+    "cuisine": "Contemporary American",
+    "neighborhood": "Downtown",
+    "city": "Austin",
+    "description": "Hestia is downtown Austin's Michelin-starred live fire restaurant. A custom 20-foot hearth anchors the dining room and nearly every dish is shaped by flame. Choose from a 12-course tasting menu or à la carte. The wine program features 400 bottles with iconic producers and has been awarded the Wine Spectator Best of Award of Excellence since 2023.  Our sommeliers are on the floor every night to guide you. We accept reservations 60 days in advance. For parties over 6, please email us at info@hestiaaustin.com. Private dining and full buyouts available for groups.",
+    "url": "https://www.opentable.com/r/hestia-austin-2",
+    "lat": 30.2668723,
+    "lng": -97.7500637
   },
   {
     "name": "Kemuri Tatsu-ya",
@@ -150,16 +150,6 @@
     "lng": -97.7684966
   },
   {
-    "name": "Canje",
-    "cuisine": "Caribbean",
-    "neighborhood": "East Austin",
-    "city": "Austin",
-    "description": "Traditional meets modern in this new age Caribbean cuisine restaurant brought you by Chef Tavel Bristol-Joseph of E&R Hospitality Group. Named after the Canje pheasant, national bird of Guyana, Canje pulls inspiration not just from mainland Guyana, but from Jamaica to Puerto Rico, and all the islands in between. Our menu explores the cooking techniques, ingredients, and many expressions of vibrant food across the region.Tucked away on the east side of Austin, this lively environment brings a unique cocktail program boasting both spirit forward and fruit driven cocktails and a small selection of natural wines alongside our inventive food menu.We accept reservations 60 days in advance. For parties over 7, please email us at info@canjeatx.com",
-    "url": "https://www.opentable.com/r/canje-austin",
-    "lat": 30.2616262,
-    "lng": -97.721465
-  },
-  {
     "name": "Birdie's  (Limited Reservations - Walk-in Always Available)",
     "cuisine": "Farm-to-table",
     "neighborhood": "East Austin",
@@ -168,6 +158,16 @@
     "url": "https://www.opentable.com/r/birdies-austin",
     "lat": 30.2745499,
     "lng": -97.7164851
+  },
+  {
+    "name": "Canje",
+    "cuisine": "Caribbean",
+    "neighborhood": "East Austin",
+    "city": "Austin",
+    "description": "Traditional meets modern in this new age Caribbean cuisine restaurant brought you by Chef Tavel Bristol-Joseph of E&R Hospitality Group. Named after the Canje pheasant, national bird of Guyana, Canje pulls inspiration not just from mainland Guyana, but from Jamaica to Puerto Rico, and all the islands in between. Our menu explores the cooking techniques, ingredients, and many expressions of vibrant food across the region.Tucked away on the east side of Austin, this lively environment brings a unique cocktail program boasting both spirit forward and fruit driven cocktails and a small selection of natural wines alongside our inventive food menu.We accept reservations 60 days in advance. For parties over 7, please email us at info@canjeatx.com",
+    "url": "https://www.opentable.com/r/canje-austin",
+    "lat": 30.2616262,
+    "lng": -97.721465
   },
   {
     "name": "Nixta Taqueria - Austin",
@@ -220,12 +220,12 @@
     "lng": -76.6140149
   },
   {
-    "name": "Chai Pani",
-    "cuisine": "Indian",
-    "neighborhood": "NoMa",
+    "name": "Amazonia",
+    "cuisine": "Peruvian",
+    "neighborhood": "Mount Vernon Square",
     "city": "Baltimore",
-    "description": "Chai Pani is a James Beard Award-winning restaurant by chef Meherwan Irani, known internationally for broadening the representation of Indian street food in America. Meherwan and Vishwesh Bhatt, the executive chef and southern food icon, believe Indian street food - the everyday cuisine of more than a billion people - reflects the greatness of India. The shareable menu they created honors both street food and Irani cafe traditions of chaat (street snacks), uttapam (savory fermented pancakes), chhota plates (truck stop–style small plates), sigri (grill), pav (street sandwiches, pronounced “pow”), and specialties.   An experience that sparks your curiosity, blasts your culinary and visual senses under kaleidoscopic colors, garlands of bougainvillea, and hand-painted museum-worthy murals by local District artists - transporting you to the streets of Mumbai. Ok! Be one of a billion. Come visit us!",
-    "url": "https://www.opentable.com/r/chai-pani-washington-dc",
+    "description": "Venture into the relaxed ambiance of Amazonia, our inviting upstairs bar, dining room and rooftop hideaway. As one of the first Amazonian restaurants in the U.S., discover the exotic flavors and ingredients from Peru's rainforest, as well as favorite Peruvian staples. Here you can explore a thoughtfully curated selection of pisco and imaginative cocktails. The dishes you'll enjoy in Amazonia are meant for sharing, and are expertly prepared by the very same Michelin awarded kitchen team from Causa downstairs.We offer our Sour Hour happy hour at are bar and bar tables Monday thru Friday from open till 7 pm. Bar seating is available first come, first served. Reservations are not available for Sour Hour.",
+    "url": "https://www.opentable.com/r/amazonia-washington",
     "lat": null,
     "lng": null
   },
@@ -240,12 +240,12 @@
     "lng": null
   },
   {
-    "name": "Amazonia",
-    "cuisine": "Peruvian",
-    "neighborhood": "Mount Vernon Square",
+    "name": "Chai Pani",
+    "cuisine": "Indian",
+    "neighborhood": "NoMa",
     "city": "Baltimore",
-    "description": "Venture into the relaxed ambiance of Amazonia, our inviting upstairs bar, dining room and rooftop hideaway. As one of the first Amazonian restaurants in the U.S., discover the exotic flavors and ingredients from Peru's rainforest, as well as favorite Peruvian staples. Here you can explore a thoughtfully curated selection of pisco and imaginative cocktails. The dishes you'll enjoy in Amazonia are meant for sharing, and are expertly prepared by the very same Michelin awarded kitchen team from Causa downstairs.We offer our Sour Hour happy hour at are bar and bar tables Monday thru Friday from open till 7 pm. Bar seating is available first come, first served. Reservations are not available for Sour Hour.",
-    "url": "https://www.opentable.com/r/amazonia-washington",
+    "description": "Chai Pani is a James Beard Award-winning restaurant by chef Meherwan Irani, known internationally for broadening the representation of Indian street food in America. Meherwan and Vishwesh Bhatt, the executive chef and southern food icon, believe Indian street food - the everyday cuisine of more than a billion people - reflects the greatness of India. The shareable menu they created honors both street food and Irani cafe traditions of chaat (street snacks), uttapam (savory fermented pancakes), chhota plates (truck stop–style small plates), sigri (grill), pav (street sandwiches, pronounced “pow”), and specialties.   An experience that sparks your curiosity, blasts your culinary and visual senses under kaleidoscopic colors, garlands of bougainvillea, and hand-painted museum-worthy murals by local District artists - transporting you to the streets of Mumbai. Ok! Be one of a billion. Come visit us!",
+    "url": "https://www.opentable.com/r/chai-pani-washington-dc",
     "lat": null,
     "lng": null
   },
@@ -270,16 +270,6 @@
     "lng": -76.6140149
   },
   {
-    "name": "Celebration by Rupa Vira",
-    "cuisine": "Contemporary Indian",
-    "neighborhood": "Ashburn",
-    "city": "Baltimore",
-    "description": "Experience the vibrant essence of Indian cuisine at Celebration by Rupa Vira, where traditional flavors meet contemporary innovation. Our menu showcases beloved classics reimagined with a modern twist, offering everything from street food-inspired starters to regional specialties. Join us for our popular Sunday Brunch Buffet or indulge in a flavorful dinner paired with handcrafted cocktails. Perfect for family outings, date nights, or special celebrations, our warm hospitality and bold, creative dishes ensure every meal is a memorable occasion. Discover the taste of India like never before.Rated:Top 10 Best Restaurants - Northern Virginia50 Best Restaurants - Northern Virginia Magazine8 Best Indian Restaurants - Washington PostBest of Loudoun - Best Indian Restaurant",
-    "url": "https://www.opentable.com/r/celebration-by-rupa-vira-ashburn",
-    "lat": null,
-    "lng": null
-  },
-  {
     "name": "Causa",
     "cuisine": "Peruvian",
     "neighborhood": "Shaw",
@@ -288,6 +278,16 @@
     "url": "https://www.opentable.com/r/causa-washington",
     "lat": 39.3556119,
     "lng": -76.6459631
+  },
+  {
+    "name": "Bresca",
+    "cuisine": "Contemporary French / American",
+    "neighborhood": "U Street Corridor",
+    "city": "Baltimore",
+    "description": "Bresca offers A La Carte and Tasting Menu options! Parties of 5 or more will be required to do our Chef's Tasting Menu. We are a Contemporary French restaurant and cocktail bar located in the bustling 14th Street neighborhood.  Our team explores the finest in seasonal ingredients paired with genuine hospitality.",
+    "url": "https://www.opentable.com/r/bresca-washington",
+    "lat": null,
+    "lng": null
   },
   {
     "name": "Queen's English",
@@ -310,32 +310,12 @@
     "lng": -76.6613057
   },
   {
-    "name": "Centrolina",
-    "cuisine": "Italian",
-    "neighborhood": "Penn Quarter",
+    "name": "Celebration by Rupa Vira",
+    "cuisine": "Contemporary Indian",
+    "neighborhood": "Ashburn",
     "city": "Baltimore",
-    "description": "Centrolina is an Italian restaurant and market, locally owned and operated by Chef Amy Brandwein, set in Washington’s CityCenterDC development. The Osteria showcases a seasonally driven menu of authentic and innovative Italian dishes offered for lunch and dinner. Chef Brandwein's menu is inspired from the seasons, Italian regionality and the wide variety of Chef curated product in the adjoining market. The market showcases a selection of imported Italian specialty items along with locally sourced meat, sustainable fish, and produce from local farms.  The Centrolina kitchen produces daily hand crafted fresh pasta and sauces, antipasti and entrees available for takeaway. For parties of 7 people or more, we do require a prix-fixe menu, please email caroline@centrolinadc.com for additional information.",
-    "url": "https://www.opentable.com/r/centrolina",
-    "lat": null,
-    "lng": null
-  },
-  {
-    "name": "Bresca",
-    "cuisine": "Contemporary French / American",
-    "neighborhood": "U Street Corridor",
-    "city": "Baltimore",
-    "description": "Bresca offers A La Carte and Tasting Menu options! Parties of 5 or more will be required to do our Chef's Tasting Menu. We are a Contemporary French restaurant and cocktail bar located in the bustling 14th Street neighborhood.  Our team explores the finest in seasonal ingredients paired with genuine hospitality.",
-    "url": "https://www.opentable.com/r/bresca-washington",
-    "lat": null,
-    "lng": null
-  },
-  {
-    "name": "Rye Bunny",
-    "cuisine": "Farm-to-table",
-    "neighborhood": "Adams Morgan",
-    "city": "Baltimore",
-    "description": "Rye Bunny is the newest concept from husband-and-wife restaurateurs Jon Sybert and Jill Tyler, the team behind the Michelin-starred restaurant Tail Up Goat.Chef Sybert's menu showcases hyper-seasonal, craveable dishes with unexpected twists, shaped by relationships with Mid-Atlantic farmers and purveyors he's cultivated over two decades. Rye Bunny introduces a fresh model for hospitality in D.C. The restaurant will operate as a counter-service concept, allowing the team to rethink the traditional dining structure while maintaining the creativity and quality guests expect from the folks behind Tail Up Goat.Rye Bunny is focused on seasonal cooking, community, and sustainable hospitality, where exceptional ingredients, inventive dishes, and a welcoming atmosphere come together in a uniquely modern D.C. dining experience.While walk-ins take priority, two tables per night are available via OpenTable.",
-    "url": "https://www.opentable.com/r/rye-bunny-washington",
+    "description": "Experience the vibrant essence of Indian cuisine at Celebration by Rupa Vira, where traditional flavors meet contemporary innovation. Our menu showcases beloved classics reimagined with a modern twist, offering everything from street food-inspired starters to regional specialties. Join us for our popular Sunday Brunch Buffet or indulge in a flavorful dinner paired with handcrafted cocktails. Perfect for family outings, date nights, or special celebrations, our warm hospitality and bold, creative dishes ensure every meal is a memorable occasion. Discover the taste of India like never before.Rated:Top 10 Best Restaurants - Northern Virginia50 Best Restaurants - Northern Virginia Magazine8 Best Indian Restaurants - Washington PostBest of Loudoun - Best Indian Restaurant",
+    "url": "https://www.opentable.com/r/celebration-by-rupa-vira-ashburn",
     "lat": null,
     "lng": null
   },
@@ -350,12 +330,22 @@
     "lng": null
   },
   {
-    "name": "The Duck and the Peach",
-    "cuisine": "American",
-    "neighborhood": "Capitol Hill",
+    "name": "Centrolina",
+    "cuisine": "Italian",
+    "neighborhood": "Penn Quarter",
     "city": "Baltimore",
-    "description": "The Duck & The Peach is a New American restaurant in D.C.’s Capitol Hill, inspired by the fresh flavors of California and the warmth of New England. Led by Executive Chef Katarina Petonito and Rammy's Pastry Chef of the Year Rochelle Cooper, our seasonal menu features signature dishes like rotisserie duck with watercress panzanella and elegant, handcrafted desserts.Enjoy the full menu at our bar, offering craft cocktails and a curated wine list featuring women-made selections. Dinner is a celebration of the seasons, while our casual weekend brunch invites you to gather with friends and family. The space feels like stepping into a dear friend’s home—charming, warm, and welcoming.Join us at The Duck & The Peach, where every meal is a meaningful celebration of food, connection, and community. Named a James Beard Finalist in 2024 and one of D.C.’s 25 best restaurants by The New York Times, we can’t wait to welcome you.",
-    "url": "https://www.opentable.com/r/the-duck-and-the-peach-washington",
+    "description": "Centrolina is an Italian restaurant and market, locally owned and operated by Chef Amy Brandwein, set in Washington’s CityCenterDC development. The Osteria showcases a seasonally driven menu of authentic and innovative Italian dishes offered for lunch and dinner. Chef Brandwein's menu is inspired from the seasons, Italian regionality and the wide variety of Chef curated product in the adjoining market. The market showcases a selection of imported Italian specialty items along with locally sourced meat, sustainable fish, and produce from local farms.  The Centrolina kitchen produces daily hand crafted fresh pasta and sauces, antipasti and entrees available for takeaway. For parties of 7 people or more, we do require a prix-fixe menu, please email caroline@centrolinadc.com for additional information.",
+    "url": "https://www.opentable.com/r/centrolina",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "name": "Rye Bunny",
+    "cuisine": "Farm-to-table",
+    "neighborhood": "Adams Morgan",
+    "city": "Baltimore",
+    "description": "Rye Bunny is the newest concept from husband-and-wife restaurateurs Jon Sybert and Jill Tyler, the team behind the Michelin-starred restaurant Tail Up Goat.Chef Sybert's menu showcases hyper-seasonal, craveable dishes with unexpected twists, shaped by relationships with Mid-Atlantic farmers and purveyors he's cultivated over two decades. Rye Bunny introduces a fresh model for hospitality in D.C. The restaurant will operate as a counter-service concept, allowing the team to rethink the traditional dining structure while maintaining the creativity and quality guests expect from the folks behind Tail Up Goat.Rye Bunny is focused on seasonal cooking, community, and sustainable hospitality, where exceptional ingredients, inventive dishes, and a welcoming atmosphere come together in a uniquely modern D.C. dining experience.While walk-ins take priority, two tables per night are available via OpenTable.",
+    "url": "https://www.opentable.com/r/rye-bunny-washington",
     "lat": null,
     "lng": null
   },
@@ -370,12 +360,12 @@
     "lng": null
   },
   {
-    "name": "Elcielo Washington DC",
-    "cuisine": "Colombian",
-    "neighborhood": "NoMa",
+    "name": "The Duck and the Peach",
+    "cuisine": "American",
+    "neighborhood": "Capitol Hill",
     "city": "Baltimore",
-    "description": "Discover Elcielo Washington DC, a Michelin starred restaurant offering one of the most unique fine dining experiences in the capital. Indulge in a signature tasting menu that awakens all your senses, curated by award-winning Chef Juan Manuel Barrientos, showcasing the essence of modern Colombian haute cuisine. Each dish blends innovation with tradition, crafted from seasonal local ingredients and tailored for every guest, including vegetarians and those with allergies. Located at La Cosecha on 4th St NE in the Union Market District. Are you ready to taste the magic?",
-    "url": "https://www.opentable.com/r/el-cielo-washington-dc",
+    "description": "The Duck & The Peach is a New American restaurant in D.C.’s Capitol Hill, inspired by the fresh flavors of California and the warmth of New England. Led by Executive Chef Katarina Petonito and Rammy's Pastry Chef of the Year Rochelle Cooper, our seasonal menu features signature dishes like rotisserie duck with watercress panzanella and elegant, handcrafted desserts.Enjoy the full menu at our bar, offering craft cocktails and a curated wine list featuring women-made selections. Dinner is a celebration of the seasons, while our casual weekend brunch invites you to gather with friends and family. The space feels like stepping into a dear friend’s home—charming, warm, and welcoming.Join us at The Duck & The Peach, where every meal is a meaningful celebration of food, connection, and community. Named a James Beard Finalist in 2024 and one of D.C.’s 25 best restaurants by The New York Times, we can’t wait to welcome you.",
+    "url": "https://www.opentable.com/r/the-duck-and-the-peach-washington",
     "lat": null,
     "lng": null
   },
@@ -388,6 +378,16 @@
     "url": "https://www.opentable.com/r/xiquet-by-danny-lledo-washington",
     "lat": 39.2643456,
     "lng": -76.6613057
+  },
+  {
+    "name": "Elcielo Washington DC",
+    "cuisine": "Colombian",
+    "neighborhood": "NoMa",
+    "city": "Baltimore",
+    "description": "Discover Elcielo Washington DC, a Michelin starred restaurant offering one of the most unique fine dining experiences in the capital. Indulge in a signature tasting menu that awakens all your senses, curated by award-winning Chef Juan Manuel Barrientos, showcasing the essence of modern Colombian haute cuisine. Each dish blends innovation with tradition, crafted from seasonal local ingredients and tailored for every guest, including vegetarians and those with allergies. Located at La Cosecha on 4th St NE in the Union Market District. Are you ready to taste the magic?",
+    "url": "https://www.opentable.com/r/el-cielo-washington-dc",
+    "lat": null,
+    "lng": null
   },
   {
     "name": "Naja Mediterranean",
@@ -460,22 +460,22 @@
     "lng": -79.9636567
   },
   {
-    "name": "Fin & Fino - Uptown Charlotte",
-    "cuisine": "Seafood",
-    "neighborhood": "Uptown",
-    "city": "Charlotte",
-    "description": "Dive into a Sea of Flavor at Fin & FinoFin & Fino is a social seafood haven in the heart of Uptown Charlotte, where fresh flavors and vibrant energy collide. Indulge in a culinary journey across the sea with our menu of innovative small plates, featuring the finest catches and seasonal ingredients. From succulent oysters and housemade pasta to mouthwatering proteins and locally sourced produce, every bite is a celebration of the ocean's bounty.Our lively yet elegant ambiance sets the stage for an unforgettable dining experience. Whether you're sharing plates with friends, enjoying a romantic dinner, or celebrating a special occasion, Fin & Fino promises a night to remember.So, come embark on a culinary adventure at Fin & Fino, where the freshest flavors and vibrant atmosphere create a truly unique dining experience.",
-    "url": "https://www.opentable.com/r/fin-and-fino-uptown-charlotte",
-    "lat": 35.227174,
-    "lng": -80.8430828
-  },
-  {
     "name": "La Belle Helene",
     "cuisine": "French",
     "neighborhood": "Uptown",
     "city": "Charlotte",
     "description": "From the team that brought you Church and Union Charlotte, Church and Union Charleston, Tempest Charleston, Church and Union Nashville and Ophelia's Nashville, La Belle Helene is a refined brasserie serving French fare, beer & wine in a soaring, elegant space with a lengthy bar.",
     "url": "https://www.opentable.com/r/la-belle-helene-charlotte-2",
+    "lat": 35.227174,
+    "lng": -80.8430828
+  },
+  {
+    "name": "Fin & Fino - Uptown Charlotte",
+    "cuisine": "Seafood",
+    "neighborhood": "Uptown",
+    "city": "Charlotte",
+    "description": "Dive into a Sea of Flavor at Fin & FinoFin & Fino is a social seafood haven in the heart of Uptown Charlotte, where fresh flavors and vibrant energy collide. Indulge in a culinary journey across the sea with our menu of innovative small plates, featuring the finest catches and seasonal ingredients. From succulent oysters and housemade pasta to mouthwatering proteins and locally sourced produce, every bite is a celebration of the ocean's bounty.Our lively yet elegant ambiance sets the stage for an unforgettable dining experience. Whether you're sharing plates with friends, enjoying a romantic dinner, or celebrating a special occasion, Fin & Fino promises a night to remember.So, come embark on a culinary adventure at Fin & Fino, where the freshest flavors and vibrant atmosphere create a truly unique dining experience.",
+    "url": "https://www.opentable.com/r/fin-and-fino-uptown-charlotte",
     "lat": 35.227174,
     "lng": -80.8430828
   },
@@ -540,16 +540,6 @@
     "lng": -87.6776158
   },
   {
-    "name": "Lula Cafe",
-    "cuisine": "Contemporary American",
-    "neighborhood": "Logan Square",
-    "city": "Chicago",
-    "description": "Since 1999, Lula Cafe has been serving guests in Logan Square with seasonally inspired dishes, locally sourced beverages, and the warm hospitality that embodies what every good neighborhood restaurant should. Whether you are brunching with friends, celebrating your birthday with a special dinner, or just need a home away from home. We got you covered. Unless it is Tuesday, because we are closed that day.",
-    "url": "https://www.opentable.com/r/lula-cafe",
-    "lat": 41.9276884,
-    "lng": -87.7068069
-  },
-  {
     "name": "Momotaro",
     "cuisine": "Japanese",
     "neighborhood": "West Loop",
@@ -558,6 +548,16 @@
     "url": "https://www.opentable.com/r/momotaro-chicago",
     "lat": 41.8859058,
     "lng": -87.6484698
+  },
+  {
+    "name": "Lula Cafe",
+    "cuisine": "Contemporary American",
+    "neighborhood": "Logan Square",
+    "city": "Chicago",
+    "description": "Since 1999, Lula Cafe has been serving guests in Logan Square with seasonally inspired dishes, locally sourced beverages, and the warm hospitality that embodies what every good neighborhood restaurant should. Whether you are brunching with friends, celebrating your birthday with a special dinner, or just need a home away from home. We got you covered. Unless it is Tuesday, because we are closed that day.",
+    "url": "https://www.opentable.com/r/lula-cafe",
+    "lat": 41.9276884,
+    "lng": -87.7068069
   },
   {
     "name": "Gingie",
@@ -630,6 +630,16 @@
     "lng": -87.6433844
   },
   {
+    "name": "Chicago Cut Steakhouse",
+    "cuisine": "Steakhouse",
+    "neighborhood": "River North (Chicago)",
+    "city": "Chicago",
+    "description": "Chicago Cut Steakhouse is one of Chicago’s most iconic dining experiences in a city that boasts dozens of options for steak-centric dining. Our downtown Chicago steakhouse offers guests a selection of signature, USDA-certified prime beef that is hand-cut and dry-aged on site. Our curated menu also features fish, shellfish, chops and a selection of unique side dishes and appetizers. In addition to delicious martinis and specialty cocktails, Chicago Cut offers a wine list with more than 600 bottles that has been highlighted Wine Spectator, the world’s leading authority on wine. Our dining area features a lively bar scene, vibrant red velvet banquettes and spacious dining tables, private dining options and beautiful, sweeping views of the Chicago River. In the warm months, we also open our sprawling outdoor dining patio, which makes Chicago Cut an excellent spot for an outdoor brunch, lunch or dinner reservation along the river.",
+    "url": "https://www.opentable.com/chicago-cut-steakhouse",
+    "lat": 41.8881786,
+    "lng": -87.6333711
+  },
+  {
     "name": "PIZZ'AMICI",
     "cuisine": "Pizza Bar",
     "neighborhood": "West Town",
@@ -650,14 +660,14 @@
     "lng": -87.6701778
   },
   {
-    "name": "Chicago Cut Steakhouse",
-    "cuisine": "Steakhouse",
-    "neighborhood": "River North (Chicago)",
+    "name": "Alinea",
+    "cuisine": "Contemporary American",
+    "neighborhood": "Lincoln Park",
     "city": "Chicago",
-    "description": "Chicago Cut Steakhouse is one of Chicago’s most iconic dining experiences in a city that boasts dozens of options for steak-centric dining. Our downtown Chicago steakhouse offers guests a selection of signature, USDA-certified prime beef that is hand-cut and dry-aged on site. Our curated menu also features fish, shellfish, chops and a selection of unique side dishes and appetizers. In addition to delicious martinis and specialty cocktails, Chicago Cut offers a wine list with more than 600 bottles that has been highlighted Wine Spectator, the world’s leading authority on wine. Our dining area features a lively bar scene, vibrant red velvet banquettes and spacious dining tables, private dining options and beautiful, sweeping views of the Chicago River. In the warm months, we also open our sprawling outdoor dining patio, which makes Chicago Cut an excellent spot for an outdoor brunch, lunch or dinner reservation along the river.",
-    "url": "https://www.opentable.com/chicago-cut-steakhouse",
-    "lat": 41.8881786,
-    "lng": -87.6333711
+    "description": "Alinea has been universally praised for its innovative approach to modernist cuisine. It has been named the Best Restaurant in the World by Elite Traveler, the Best Restaurant in North America by The World’s 50 Best Restaurants, and the Best Restaurant in the U.S. by Gourmet and Business Insider. Alinea has won James Beard Awards for Outstanding Restaurant in the U.S., Outstanding Service in the U.S., and Outstanding Chef in the U.S. and is one of only 30 restaurants in the U.S. to have achieved a coveted Michelin 3-Star rating. Every night, Chef Grant Achatz and his team offer three distinct experiences at Alinea: the Kitchen Table, The Gallery, and The Salon.Visit alinearestaurant.com/faq for additional experience and dining information.",
+    "url": "https://www.opentable.com/r/alinea",
+    "lat": 41.9134372,
+    "lng": -87.648199
   },
   {
     "name": "Kasama",
@@ -680,16 +690,6 @@
     "lng": -87.6524319
   },
   {
-    "name": "Ever",
-    "cuisine": "American",
-    "neighborhood": "West Loop",
-    "city": "Chicago",
-    "description": "Two-Michelin-starred culinary masterpiece of Chef Curtis Duffy. Every aspect of the dining experience is meticulously crafted, from the architectural design and ambiance to the precise execution of each dish. Chef Duffy transforms seasonal ingredients into an immersive tasting menu that is both thoughtful and daring, a culinary journey designed to captivate the senses, evoke emotions, and inspire awe.",
-    "url": "https://www.opentable.com/r/ever-chicago",
-    "lat": 41.8868452,
-    "lng": -87.660486
-  },
-  {
     "name": "Obelix",
     "cuisine": "French",
     "neighborhood": "River North (Chicago)",
@@ -700,14 +700,14 @@
     "lng": -87.6387433
   },
   {
-    "name": "Hawksmoor Chicago",
-    "cuisine": "Steakhouse",
-    "neighborhood": "River North (Chicago)",
+    "name": "Ever",
+    "cuisine": "American",
+    "neighborhood": "West Loop",
     "city": "Chicago",
-    "description": "Welcome to Hawksmoor Chicago, our biggest and boldest steakhouse yet, located in the iconic LaSalle Powerhouse in River North. We've brought everything we've learned from nearly 20 years in the UK, Ireland and the US to create something genuinely special in downtown Chicago - a city that knows and loves great steak.Named the World's Best Steak Restaurant and a James Beard Foundation semi-finalist, Hawksmoor is built on a simple philosophy: buy the best and let it shine. That means incredible beef from farms committed to sustainable farming, cooked over open fire. Our responsibly sourced seafood is treated with the same care.In our 16,500 sq ft space, with barrel-vaulted ceilings and touches from Chicago's Golden Age of Travel, you'll find world-class dining without formality - no stiff uniforms or scripts, just relaxed, knowledgeable teams who love what they do.Join us for Happy Hour (daily 4-6pm), and our award-winning Sunday Roast.",
-    "url": "https://www.opentable.com/r/hawksmoor-chicago",
-    "lat": 41.9816962,
-    "lng": -87.7425357
+    "description": "Two-Michelin-starred culinary masterpiece of Chef Curtis Duffy. Every aspect of the dining experience is meticulously crafted, from the architectural design and ambiance to the precise execution of each dish. Chef Duffy transforms seasonal ingredients into an immersive tasting menu that is both thoughtful and daring, a culinary journey designed to captivate the senses, evoke emotions, and inspire awe.",
+    "url": "https://www.opentable.com/r/ever-chicago",
+    "lat": 41.8868452,
+    "lng": -87.660486
   },
   {
     "name": "PERILLA korean steakhouse",
@@ -720,16 +720,6 @@
     "lng": -87.6321072
   },
   {
-    "name": "Alinea",
-    "cuisine": "Contemporary American",
-    "neighborhood": "Lincoln Park",
-    "city": "Chicago",
-    "description": "Alinea has been universally praised for its innovative approach to modernist cuisine. It has been named the Best Restaurant in the World by Elite Traveler, the Best Restaurant in North America by The World’s 50 Best Restaurants, and the Best Restaurant in the U.S. by Gourmet and Business Insider. Alinea has won James Beard Awards for Outstanding Restaurant in the U.S., Outstanding Service in the U.S., and Outstanding Chef in the U.S. and is one of only 30 restaurants in the U.S. to have achieved a coveted Michelin 3-Star rating. Every night, Chef Grant Achatz and his team offer three distinct experiences at Alinea: the Kitchen Table, The Gallery, and The Salon.Visit alinearestaurant.com/faq for additional experience and dining information.",
-    "url": "https://www.opentable.com/r/alinea",
-    "lat": 41.9134372,
-    "lng": -87.648199
-  },
-  {
     "name": "Sepia",
     "cuisine": "Contemporary American",
     "neighborhood": "West Loop",
@@ -738,6 +728,16 @@
     "url": "https://www.opentable.com/r/sepia-chicago",
     "lat": 41.883943,
     "lng": -87.6425174
+  },
+  {
+    "name": "Hawksmoor Chicago",
+    "cuisine": "Steakhouse",
+    "neighborhood": "River North (Chicago)",
+    "city": "Chicago",
+    "description": "Welcome to Hawksmoor Chicago, our biggest and boldest steakhouse yet, located in the iconic LaSalle Powerhouse in River North. We've brought everything we've learned from nearly 20 years in the UK, Ireland and the US to create something genuinely special in downtown Chicago - a city that knows and loves great steak.Named the World's Best Steak Restaurant and a James Beard Foundation semi-finalist, Hawksmoor is built on a simple philosophy: buy the best and let it shine. That means incredible beef from farms committed to sustainable farming, cooked over open fire. Our responsibly sourced seafood is treated with the same care.In our 16,500 sq ft space, with barrel-vaulted ceilings and touches from Chicago's Golden Age of Travel, you'll find world-class dining without formality - no stiff uniforms or scripts, just relaxed, knowledgeable teams who love what they do.Join us for Happy Hour (daily 4-6pm), and our award-winning Sunday Roast.",
+    "url": "https://www.opentable.com/r/hawksmoor-chicago",
+    "lat": 41.9816962,
+    "lng": -87.7425357
   },
   {
     "name": "Elske",
@@ -790,16 +790,6 @@
     "lng": -87.7112994
   },
   {
-    "name": "Mariscos San Pedro",
-    "cuisine": "Mexican",
-    "neighborhood": "Pilsen",
-    "city": "Chicago",
-    "description": "Mariscos San Pedro is a new Mexican seafood restaurant located in the heart of Pilsen neighborhood in the former Dusek’s restaurant space. Featuring sustainably sourced seafood, a finely curated wine list, seasonal cocktails, and superb spirit list from the trios of chefs of the acclaimed Le Bouchon, Obelix, and Taqueria Chingon. Within the same walls you will find premier music venue Thalia Hall, cocktail bar Punch House, and piano bar Tack Room.",
-    "url": "https://www.opentable.com/r/mariscos-san-pedro-chicago",
-    "lat": 41.8578003,
-    "lng": -87.6574498
-  },
-  {
     "name": "schwa",
     "cuisine": "Contemporary American",
     "neighborhood": "Bucktown / Wicker Park",
@@ -810,14 +800,14 @@
     "lng": -87.6776158
   },
   {
-    "name": "The Office",
-    "cuisine": "Bar / Lounge / Bottle Service",
-    "neighborhood": "West Loop",
+    "name": "Mariscos San Pedro",
+    "cuisine": "Mexican",
+    "neighborhood": "Pilsen",
     "city": "Chicago",
-    "description": "The Office, located directly below The Aviary, is an intimate speakeasy serving classically inspired cocktails and rare & vintage spirits. We look forward to welcoming you!Please note our business hours below:Closed on Sundays and Mondays.Tues-Thu: 5pm - 12amFri: 5pm - 1amSat: 4:30pm - 1amBar - Last call is 45 min prior to closing.Bites - The kitchen closes at 10:30 PM on Tue-Thu.To inquire about space for 7 or more guests, please contact events@thealineagroup.com.For all other inquiries regarding reservations, please contact hospitality@theaviary.com",
-    "url": "https://www.opentable.com/r/the-office-chicago-2",
-    "lat": 41.8865111,
-    "lng": -87.6518726
+    "description": "Mariscos San Pedro is a new Mexican seafood restaurant located in the heart of Pilsen neighborhood in the former Dusek’s restaurant space. Featuring sustainably sourced seafood, a finely curated wine list, seasonal cocktails, and superb spirit list from the trios of chefs of the acclaimed Le Bouchon, Obelix, and Taqueria Chingon. Within the same walls you will find premier music venue Thalia Hall, cocktail bar Punch House, and piano bar Tack Room.",
+    "url": "https://www.opentable.com/r/mariscos-san-pedro-chicago",
+    "lat": 41.8578003,
+    "lng": -87.6574498
   },
   {
     "name": "The Aviary",
@@ -828,6 +818,16 @@
     "url": "https://www.opentable.com/r/the-aviary-chicago",
     "lat": 41.8864563,
     "lng": -87.6520185
+  },
+  {
+    "name": "The Office",
+    "cuisine": "Bar / Lounge / Bottle Service",
+    "neighborhood": "West Loop",
+    "city": "Chicago",
+    "description": "The Office, located directly below The Aviary, is an intimate speakeasy serving classically inspired cocktails and rare & vintage spirits. We look forward to welcoming you!Please note our business hours below:Closed on Sundays and Mondays.Tues-Thu: 5pm - 12amFri: 5pm - 1amSat: 4:30pm - 1amBar - Last call is 45 min prior to closing.Bites - The kitchen closes at 10:30 PM on Tue-Thu.To inquire about space for 7 or more guests, please contact events@thealineagroup.com.For all other inquiries regarding reservations, please contact hospitality@theaviary.com",
+    "url": "https://www.opentable.com/r/the-office-chicago-2",
+    "lat": 41.8865111,
+    "lng": -87.6518726
   },
   {
     "name": "Next",
@@ -1110,22 +1110,22 @@
     "lng": -105.0016537
   },
   {
-    "name": "Quality Italian- Denver",
-    "cuisine": "Italian",
-    "neighborhood": "Cherry Creek",
-    "city": "Denver",
-    "description": "Quality Italian in Denver is open for indoor dining and outdoor patio dining!Visit us at www.qualityitaliandenver.com for more information.",
-    "url": "https://www.opentable.com/r/quality-italian-denver-2",
-    "lat": 39.7166139,
-    "lng": -104.9524963
-  },
-  {
     "name": "Alteño Denver",
     "cuisine": "Mexican",
     "neighborhood": "Cherry Creek",
     "city": "Denver",
     "description": "From the heart of Michelin-starred Chef/Owner Johnny Curiel comes Alteño. Curiel’s newest creation pays homage to his Jaliscan Highland roots and traditions, incorporating a mix of heritage flavors and rustic preparations that spotlight the cuisine and culture of the iconic Los Altos de Jalisco. The spirit of Johnny’s restaurateur father, the original Alteño, is felt in the very soul of the restaurant.The campestre influence woven throughout Alteño is inspired by Johnny’s childhood spent in the mountainous region of Los Altos, known for its rolling hills, historic colonial architecture, and wild, untamed land. Chef Johnny and his partner and wife, Kasie, developed the beverage program balancing top-shelf, native Mexican flavors and agave spirits like raicilla and mezcal, with classic cocktails and a wine list that includes a selection of Mexican, European and American wines overseen by Alteño’s in-house sommelier.",
     "url": "https://www.opentable.com/r/alteno-denver",
+    "lat": 39.7166139,
+    "lng": -104.9524963
+  },
+  {
+    "name": "Quality Italian- Denver",
+    "cuisine": "Italian",
+    "neighborhood": "Cherry Creek",
+    "city": "Denver",
+    "description": "Quality Italian in Denver is open for indoor dining and outdoor patio dining!Visit us at www.qualityitaliandenver.com for more information.",
+    "url": "https://www.opentable.com/r/quality-italian-denver-2",
     "lat": 39.7166139,
     "lng": -104.9524963
   },
@@ -1240,16 +1240,6 @@
     "lng": -105.0024292
   },
   {
-    "name": "Four by Brother Luck",
-    "cuisine": "Southwest",
-    "neighborhood": "Colorado Springs",
-    "city": "Denver",
-    "description": "At Four, the rugged peaks of Colorado meet the sun-soaked deserts of the Southwest: regional cooking through the four seasons. Founded by chef-owner Brother Luck and led in the kitchen by Executive Chef Ashley Brown, the menu changes each season to follow what the Four Corners region grows, raises, and forages — from wild game and river fish to farm harvests and foraged finds. Choose a rotating four-course tasting or order à la carte, with craft cocktails, local beer, and a curated wine list. The room is casual and elegant; the cooking is serious. Chef-owner Brother Luck is a James Beard Semifinalist for Best Chef: Mountain, a Top Chef and Beat Bobby Flay alum, and author of No Lucks Given.We offer happy hour Tuesday - Thursday from 3pm-5pm, with discounted drinks and bar appetizers. Dinner service begins at 5pm Tuesday - Sunday.Vegan 4-course Menu Offered in addition to regular menu",
-    "url": "https://www.opentable.com/r/four-by-brother-luck-colorado-springs",
-    "lat": null,
-    "lng": null
-  },
-  {
     "name": "Frasca Food and Wine",
     "cuisine": "Italian",
     "neighborhood": "Boulder",
@@ -1258,6 +1248,16 @@
     "url": "https://www.opentable.com/r/frasca-food-and-wine",
     "lat": 39.7405051,
     "lng": -105.0024292
+  },
+  {
+    "name": "Four by Brother Luck",
+    "cuisine": "Southwest",
+    "neighborhood": "Colorado Springs",
+    "city": "Denver",
+    "description": "At Four, the rugged peaks of Colorado meet the sun-soaked deserts of the Southwest: regional cooking through the four seasons. Founded by chef-owner Brother Luck and led in the kitchen by Executive Chef Ashley Brown, the menu changes each season to follow what the Four Corners region grows, raises, and forages — from wild game and river fish to farm harvests and foraged finds. Choose a rotating four-course tasting or order à la carte, with craft cocktails, local beer, and a curated wine list. The room is casual and elegant; the cooking is serious. Chef-owner Brother Luck is a James Beard Semifinalist for Best Chef: Mountain, a Top Chef and Beat Bobby Flay alum, and author of No Lucks Given.We offer happy hour Tuesday - Thursday from 3pm-5pm, with discounted drinks and bar appetizers. Dinner service begins at 5pm Tuesday - Sunday.Vegan 4-course Menu Offered in addition to regular menu",
+    "url": "https://www.opentable.com/r/four-by-brother-luck-colorado-springs",
+    "lat": null,
+    "lng": null
   },
   {
     "name": "Rootstalk",
@@ -1280,16 +1280,6 @@
     "lng": -83.0880478
   },
   {
-    "name": "Standby",
-    "cuisine": "Contemporary American",
-    "neighborhood": "Detroit",
-    "city": "Detroit",
-    "description": "A contemporary cocktail bar and restaurant in the heart of Detroit. Standby’s beverage program uses innovative techniques to bring new flavors and experiences to the glass while paying homage to the classics. The kitchen focuses on small plates designed for sharing, with a concise selection of mains, and a smash burger to round things out.Tales of the Cocktail - Regional Top Ten Best US Restaurant Bar - 2026The Pinnacle Guide - Awarded 2 Pins “Outstanding” - 2025Tales of the Cocktail - Regional Top Ten US Bar Team – 2023James Beard Semifinalist - Outstanding Bar Program - 2017 & 2018Tales of the Cocktail - Regional Top Ten Best American Cocktail Bar – 2020 & 2024",
-    "url": "https://www.opentable.com/r/standby-detroit",
-    "lat": 42.3347603,
-    "lng": -83.0470636
-  },
-  {
     "name": "Bar Pigalle",
     "cuisine": "Contemporary French / American",
     "neighborhood": "Detroit",
@@ -1298,6 +1288,16 @@
     "url": "https://www.opentable.com/r/bar-pigalle-detroit",
     "lat": 42.3449667,
     "lng": -83.0537712
+  },
+  {
+    "name": "Standby",
+    "cuisine": "Contemporary American",
+    "neighborhood": "Detroit",
+    "city": "Detroit",
+    "description": "A contemporary cocktail bar and restaurant in the heart of Detroit. Standby’s beverage program uses innovative techniques to bring new flavors and experiences to the glass while paying homage to the classics. The kitchen focuses on small plates designed for sharing, with a concise selection of mains, and a smash burger to round things out.Tales of the Cocktail - Regional Top Ten Best US Restaurant Bar - 2026The Pinnacle Guide - Awarded 2 Pins “Outstanding” - 2025Tales of the Cocktail - Regional Top Ten US Bar Team – 2023James Beard Semifinalist - Outstanding Bar Program - 2017 & 2018Tales of the Cocktail - Regional Top Ten Best American Cocktail Bar – 2020 & 2024",
+    "url": "https://www.opentable.com/r/standby-detroit",
+    "lat": 42.3347603,
+    "lng": -83.0470636
   },
   {
     "name": "Pine Hall",
@@ -1350,16 +1350,6 @@
     "lng": -157.8613412
   },
   {
-    "name": "MW Restaurant",
-    "cuisine": "Seafood",
-    "neighborhood": "Honolulu",
-    "city": "Hawaii",
-    "description": "Discover the vibrant flavors of Hawaii at MW Restaurant, where renowned chefs Wade Ueoka and Michelle Karr-Ueoka showcase their passion for local cuisine. Now on the 2nd floor of the Velocity Honolulu Building, our new location offers a refined yet casual dining experience that celebrates Hawaii’s rich culinary heritage.Conveniently located across from the Blaisdell Center, use “Velocity Honolulu” or “888 Kapiolani Blvd” for accurate directions. Valet parking is available at the entrance from Kapiolani Blvd up the ramp; avoid parking in the MW Valet-only stall on the ground level as it is subject to towing.Join us to savor exquisite regional dishes and delectable desserts that have made MW Restaurant a cornerstone of Hawaii’s culinary scene. Visit https://mwrestaurant.com/ to place your order or learn more.",
-    "url": "https://www.opentable.com/r/mw-restaurant-honolulu",
-    "lat": 21.2995644,
-    "lng": -157.852455
-  },
-  {
     "name": "MĀZE",
     "cuisine": "Contemporary Asian",
     "neighborhood": "Kaka'ako",
@@ -1368,6 +1358,16 @@
     "url": "https://www.opentable.com/r/maze-honolulu",
     "lat": 21.2986295,
     "lng": -157.85795
+  },
+  {
+    "name": "MW Restaurant",
+    "cuisine": "Seafood",
+    "neighborhood": "Honolulu",
+    "city": "Hawaii",
+    "description": "Discover the vibrant flavors of Hawaii at MW Restaurant, where renowned chefs Wade Ueoka and Michelle Karr-Ueoka showcase their passion for local cuisine. Now on the 2nd floor of the Velocity Honolulu Building, our new location offers a refined yet casual dining experience that celebrates Hawaii’s rich culinary heritage.Conveniently located across from the Blaisdell Center, use “Velocity Honolulu” or “888 Kapiolani Blvd” for accurate directions. Valet parking is available at the entrance from Kapiolani Blvd up the ramp; avoid parking in the MW Valet-only stall on the ground level as it is subject to towing.Join us to savor exquisite regional dishes and delectable desserts that have made MW Restaurant a cornerstone of Hawaii’s culinary scene. Visit https://mwrestaurant.com/ to place your order or learn more.",
+    "url": "https://www.opentable.com/r/mw-restaurant-honolulu",
+    "lat": 21.2995644,
+    "lng": -157.852455
   },
   {
     "name": "PARIS.HAWAII",
@@ -1400,16 +1400,6 @@
     "lng": -95.391275
   },
   {
-    "name": "Rosie Cannonball",
-    "cuisine": "Contemporary American",
-    "neighborhood": "Montrose",
-    "city": "Houston",
-    "description": "*Starting Tuesday, July 7, Rosie Cannonball will be open until 10:30pm. Our Reverse Happy Hour will take place nightly from 9:30-10:30pm, now featuring half-off pizza and wine.*At Rosie Cannonball, we’re serving European comfort food in a lively atmosphere. The restaurant celebrates the origins of cooking through open, live fire and is centered around a wood-burning oven and grill.The menu draws inspiration from individual ingredients: local vegetables, pastas and pizzas, simple seafood and locally-sourced meat cooked over live fire.Master Sommelier June Rodil curated an expansive list of delicious wines with a strong Italian, Spanish and French focus from their favorite producers new and old, along with options from progressive New World producers.  The cocktail menu has strong Italian influences, mirroring the focus of the food.Chef de Cuisine: Melven BatocabeGeneral Manager: Ricardo FloresGoodnight Hospitality Partners: Bailey & Peter McCarthy, Felipe Riccio, June Rodil",
-    "url": "https://www.opentable.com/r/rosie-cannonball-houston",
-    "lat": 29.7446985,
-    "lng": -95.391275
-  },
-  {
     "name": "ChopnBlok",
     "cuisine": "African",
     "neighborhood": "Montrose",
@@ -1428,6 +1418,16 @@
     "url": "https://www.opentable.com/r/maximo-canteen-west-university-place",
     "lat": 29.7111502,
     "lng": -95.40043
+  },
+  {
+    "name": "Rosie Cannonball",
+    "cuisine": "Contemporary American",
+    "neighborhood": "Montrose",
+    "city": "Houston",
+    "description": "*Starting Tuesday, July 7, Rosie Cannonball will be open until 10:30pm. Our Reverse Happy Hour will take place nightly from 9:30-10:30pm, now featuring half-off pizza and wine.*At Rosie Cannonball, we’re serving European comfort food in a lively atmosphere. The restaurant celebrates the origins of cooking through open, live fire and is centered around a wood-burning oven and grill.The menu draws inspiration from individual ingredients: local vegetables, pastas and pizzas, simple seafood and locally-sourced meat cooked over live fire.Master Sommelier June Rodil curated an expansive list of delicious wines with a strong Italian, Spanish and French focus from their favorite producers new and old, along with options from progressive New World producers.  The cocktail menu has strong Italian influences, mirroring the focus of the food.Chef de Cuisine: Melven BatocabeGeneral Manager: Ricardo FloresGoodnight Hospitality Partners: Bailey & Peter McCarthy, Felipe Riccio, June Rodil",
+    "url": "https://www.opentable.com/r/rosie-cannonball-houston",
+    "lat": 29.7446985,
+    "lng": -95.391275
   },
   {
     "name": "BCN Taste & Tradition",
@@ -1460,16 +1460,6 @@
     "lng": -95.3938732
   },
   {
-    "name": "JŪN",
-    "cuisine": "Contemporary American",
-    "neighborhood": "Heights / Washington",
-    "city": "Houston",
-    "description": "Restaurant by James Beard Award winning Chefs & Top Chef Alums, Chef Evelyn Garcia and Chef Henry Lu. JUN is a Contemporary American restaurant in Houston; serving chef inspired dishes. Pulling inspiration from the people of Houston Texas and Texas agriculture. JŪN also has a full bar creating signature cocktails, selections of craft beer from local brewers as well as an exciting wine list. If you are interested in booking party size 6 and more please email: booking@junbykin.com with your inquires.",
-    "url": "https://www.opentable.com/r/jun-houston",
-    "lat": 29.7678903,
-    "lng": -95.3938732
-  },
-  {
     "name": "Lee's",
     "cuisine": "Cocktail Bar",
     "neighborhood": "Southeast Houston",
@@ -1478,6 +1468,16 @@
     "url": "https://www.opentable.com/r/lees-den-houston",
     "lat": 29.6141202,
     "lng": -95.2243788
+  },
+  {
+    "name": "JŪN",
+    "cuisine": "Contemporary American",
+    "neighborhood": "Heights / Washington",
+    "city": "Houston",
+    "description": "Restaurant by James Beard Award winning Chefs & Top Chef Alums, Chef Evelyn Garcia and Chef Henry Lu. JUN is a Contemporary American restaurant in Houston; serving chef inspired dishes. Pulling inspiration from the people of Houston Texas and Texas agriculture. JŪN also has a full bar creating signature cocktails, selections of craft beer from local brewers as well as an exciting wine list. If you are interested in booking party size 6 and more please email: booking@junbykin.com with your inquires.",
+    "url": "https://www.opentable.com/r/jun-houston",
+    "lat": 29.7678903,
+    "lng": -95.3938732
   },
   {
     "name": "Bar Bludorn - Memorial",
@@ -1490,16 +1490,6 @@
     "lng": -95.6376398
   },
   {
-    "name": "Turner's Cut",
-    "cuisine": "Steakhouse",
-    "neighborhood": "Montrose",
-    "city": "Houston",
-    "description": "Turner’s Cut is Houston’s newest playground for the elite, mixing the sophistication and luxury of the Gilded Age, the indulgence and free-flowing excess of the Golden Era, spiced with the risqué, exclusive, and clandestine aura of prohibition. Featuring the most exquisite and rare cuts of meat from America and Japan, white-glove service, live bandstand music Friday and Saturday evenings, and antique design elements, Turner’s Cut is the most opulent dining experience in the city of Houston.",
-    "url": "https://www.opentable.com/r/turners-cut-houston",
-    "lat": 29.7446985,
-    "lng": -95.391275
-  },
-  {
     "name": "Kiran's",
     "cuisine": "Indian",
     "neighborhood": "Upper Kirby / Shepherd Corridor",
@@ -1508,6 +1498,16 @@
     "url": "https://www.opentable.com/r/kirans-houston",
     "lat": null,
     "lng": null
+  },
+  {
+    "name": "Turner's Cut",
+    "cuisine": "Steakhouse",
+    "neighborhood": "Montrose",
+    "city": "Houston",
+    "description": "Turner’s Cut is Houston’s newest playground for the elite, mixing the sophistication and luxury of the Gilded Age, the indulgence and free-flowing excess of the Golden Era, spiced with the risqué, exclusive, and clandestine aura of prohibition. Featuring the most exquisite and rare cuts of meat from America and Japan, white-glove service, live bandstand music Friday and Saturday evenings, and antique design elements, Turner’s Cut is the most opulent dining experience in the city of Houston.",
+    "url": "https://www.opentable.com/r/turners-cut-houston",
+    "lat": 29.7446985,
+    "lng": -95.391275
   },
   {
     "name": "Októ",
@@ -1720,16 +1720,6 @@
     "lng": -118.3388721
   },
   {
-    "name": "Rasarumah",
-    "cuisine": "Southeast Asian",
-    "neighborhood": "Westlake",
-    "city": "Los Angeles",
-    "description": "Rasarumah is Chef Johnny Lee’s celebration of Southeast Asian cuisine. Housed on the ground floor of a former brassiere factory, Rasarumah is a casual and welcoming 38-seat restaurant anchored by a stainless steel bar. The overall design draws inspiration from Penang’s bustling cafes and architecture, complete with linoleum checkered floors, wood furnishings, decorative ironwork and an eclectic lived-in feel.",
-    "url": "https://www.opentable.com/r/rasarumah-los-angeles",
-    "lat": 34.0629226,
-    "lng": -118.2728204
-  },
-  {
     "name": "Dunsmoor",
     "cuisine": "American",
     "neighborhood": "Glassell Park",
@@ -1740,14 +1730,14 @@
     "lng": -118.2322119
   },
   {
-    "name": "Antico Nuovo",
-    "cuisine": "Italian",
-    "neighborhood": "Hollywood",
+    "name": "Rasarumah",
+    "cuisine": "Southeast Asian",
+    "neighborhood": "Westlake",
     "city": "Los Angeles",
-    "description": "Antico Nuovo is a restaurant nestled in \"East Larchmont Village\" that draws inspiration from the Italian countryside.  The menu features Chef Chad Colby's ode to Italian ancient tradition and technique with hand-made pasta, wood-fired meats, vegetables, and fish. Curated and tailored to the menu, the wine program offers a deep dive into varietals from Italy and beyond.",
-    "url": "https://www.opentable.com/r/antico-nuovo-los-angeles",
-    "lat": 34.0980031,
-    "lng": -118.329523
+    "description": "Rasarumah is Chef Johnny Lee’s celebration of Southeast Asian cuisine. Housed on the ground floor of a former brassiere factory, Rasarumah is a casual and welcoming 38-seat restaurant anchored by a stainless steel bar. The overall design draws inspiration from Penang’s bustling cafes and architecture, complete with linoleum checkered floors, wood furnishings, decorative ironwork and an eclectic lived-in feel.",
+    "url": "https://www.opentable.com/r/rasarumah-los-angeles",
+    "lat": 34.0629226,
+    "lng": -118.2728204
   },
   {
     "name": "Found Oyster",
@@ -1758,6 +1748,16 @@
     "url": "https://www.opentable.com/r/found-oyster-los-angeles",
     "lat": 34.0953047,
     "lng": -118.295859
+  },
+  {
+    "name": "Antico Nuovo",
+    "cuisine": "Italian",
+    "neighborhood": "Hollywood",
+    "city": "Los Angeles",
+    "description": "Antico Nuovo is a restaurant nestled in \"East Larchmont Village\" that draws inspiration from the Italian countryside.  The menu features Chef Chad Colby's ode to Italian ancient tradition and technique with hand-made pasta, wood-fired meats, vegetables, and fish. Curated and tailored to the menu, the wine program offers a deep dive into varietals from Italy and beyond.",
+    "url": "https://www.opentable.com/r/antico-nuovo-los-angeles",
+    "lat": 34.0980031,
+    "lng": -118.329523
   },
   {
     "name": "Majordōmo",
@@ -1940,16 +1940,6 @@
     "lng": -118.4091621
   },
   {
-    "name": "The Nice Guy",
-    "cuisine": "Italian",
-    "neighborhood": "West Hollywood",
-    "city": "Los Angeles",
-    "description": "Tucked away in the heart of West Hollywood, The Nice Guy is an intimate restaurant and lounge, complete with world-class culinary offerings. A step above a restaurant, but not quite a club, the venue is a cozy, reservations-only destination for h.wood friends and family. Its aesthetic evokes the decadent lore of mafia bars and restaurants, where the owners and their friends could enjoy an evening together. Whether grabbing an early dinner or mingling into the early morning hours, the space cultivates a feeling of camaraderie among its clientele, which keeps guests coming back night after night.",
-    "url": "https://www.opentable.com/the-nice-guy",
-    "lat": 34.0923014,
-    "lng": -118.3692894
-  },
-  {
     "name": "Anajak Thai Cuisine",
     "cuisine": "Thai",
     "neighborhood": "Sherman Oaks",
@@ -1958,6 +1948,16 @@
     "url": "https://www.opentable.com/r/anajak-thai-cuisine-sherman-oaks",
     "lat": 34.1508718,
     "lng": -118.448986
+  },
+  {
+    "name": "The Nice Guy",
+    "cuisine": "Italian",
+    "neighborhood": "West Hollywood",
+    "city": "Los Angeles",
+    "description": "Tucked away in the heart of West Hollywood, The Nice Guy is an intimate restaurant and lounge, complete with world-class culinary offerings. A step above a restaurant, but not quite a club, the venue is a cozy, reservations-only destination for h.wood friends and family. Its aesthetic evokes the decadent lore of mafia bars and restaurants, where the owners and their friends could enjoy an evening together. Whether grabbing an early dinner or mingling into the early morning hours, the space cultivates a feeling of camaraderie among its clientele, which keeps guests coming back night after night.",
+    "url": "https://www.opentable.com/the-nice-guy",
+    "lat": 34.0923014,
+    "lng": -118.3692894
   },
   {
     "name": "Super Peach",
@@ -1980,16 +1980,6 @@
     "lng": -118.448986
   },
   {
-    "name": "Vespertine",
-    "cuisine": "Californian",
-    "neighborhood": "Culver City",
-    "city": "Los Angeles",
-    "description": "Chef Jordan Kahn’s Vespertine is an otherworldly fine dining destination in Los Angeles, where architecture, gastronomy, music, and art converge to create an experience unlike any other. Housed within a striking architectural masterpiece by Culver City's acclaimed architect Eric Owen Moss, Vespertine transports guests beyond the familiar.At its heart, Chef Jordan Kahn’s distinct culinary vision celebrates rare, thoughtfully sourced ingredients through pioneering techniques and imaginative expressions of flavor. Bold, soulful, and beautifully composed, each dish invites wonder and discovery, while deeply gracious hospitality and evocative storytelling create an experience that leaves guests feeling inspired and renewed.Accolades: Two Michelin Stars (2019–2026) Michelin Green Star (2024–2026) Most Beautiful Restaurants — Condé Nast World’s 100 Greatest Places — TIME Atmosphere of the Year — World Restaurant Awards",
-    "url": "https://www.opentable.com/r/vespertine-culver-city",
-    "lat": 34.0242037,
-    "lng": -118.3817724
-  },
-  {
     "name": "Amiga Amore",
     "cuisine": "Mexican",
     "neighborhood": "Highland Park",
@@ -1998,6 +1988,16 @@
     "url": "https://www.opentable.com/r/amiga-amore-los-angeles",
     "lat": 34.1099469,
     "lng": -118.1969828
+  },
+  {
+    "name": "Vespertine",
+    "cuisine": "Californian",
+    "neighborhood": "Culver City",
+    "city": "Los Angeles",
+    "description": "Chef Jordan Kahn’s Vespertine is an otherworldly fine dining destination in Los Angeles, where architecture, gastronomy, music, and art converge to create an experience unlike any other. Housed within a striking architectural masterpiece by Culver City's acclaimed architect Eric Owen Moss, Vespertine transports guests beyond the familiar.At its heart, Chef Jordan Kahn’s distinct culinary vision celebrates rare, thoughtfully sourced ingredients through pioneering techniques and imaginative expressions of flavor. Bold, soulful, and beautifully composed, each dish invites wonder and discovery, while deeply gracious hospitality and evocative storytelling create an experience that leaves guests feeling inspired and renewed.Accolades: Two Michelin Stars (2019–2026) Michelin Green Star (2024–2026) Most Beautiful Restaurants — Condé Nast World’s 100 Greatest Places — TIME Atmosphere of the Year — World Restaurant Awards",
+    "url": "https://www.opentable.com/r/vespertine-culver-city",
+    "lat": 34.0242037,
+    "lng": -118.3817724
   },
   {
     "name": "Harriet's",
@@ -2120,16 +2120,6 @@
     "lng": -80.2569947
   },
   {
-    "name": "Elcielo Miami",
-    "cuisine": "Colombian",
-    "neighborhood": "Brickell",
-    "city": "Miami",
-    "description": "El Cielo Miami ⭐ By Juan Manuel Barrientos. Nestled in the vibrant heart of Brickell, El Cielo stands out as the only Colombian restaurant in Florida graced with a Michelin Star⭐.Our signature culinary offering is a tasting menu that melds modern cuisine with an innovative sensory dining experience. Immerse yourself in a captivating atmosphere and relish our terrace with exclusive yacht access, embodying the magic of Miami.Dedicated to sustainability, we prioritize local products to deliver unforgettable experiences that celebrate our deep Latin roots. Join us on this unparalleled culinary journey in Miami.\"We do not accept late show to reservations, after 15 minutes the reservation will be considered a no show and no show fee/Cancellation will be applied. -Dress Code: Business Casual.",
-    "url": "https://www.opentable.com/r/elcielo-miami",
-    "lat": 25.7614744,
-    "lng": -80.1928833
-  },
-  {
     "name": "Zitz Sum",
     "cuisine": "Japanese Speciality",
     "neighborhood": "Coral Gables",
@@ -2138,6 +2128,16 @@
     "url": "https://www.opentable.com/r/zitz-sum-coral-gables-1",
     "lat": 25.7331105,
     "lng": -80.2585107
+  },
+  {
+    "name": "Elcielo Miami",
+    "cuisine": "Colombian",
+    "neighborhood": "Brickell",
+    "city": "Miami",
+    "description": "El Cielo Miami ⭐ By Juan Manuel Barrientos. Nestled in the vibrant heart of Brickell, El Cielo stands out as the only Colombian restaurant in Florida graced with a Michelin Star⭐.Our signature culinary offering is a tasting menu that melds modern cuisine with an innovative sensory dining experience. Immerse yourself in a captivating atmosphere and relish our terrace with exclusive yacht access, embodying the magic of Miami.Dedicated to sustainability, we prioritize local products to deliver unforgettable experiences that celebrate our deep Latin roots. Join us on this unparalleled culinary journey in Miami.\"We do not accept late show to reservations, after 15 minutes the reservation will be considered a no show and no show fee/Cancellation will be applied. -Dress Code: Business Casual.",
+    "url": "https://www.opentable.com/r/elcielo-miami",
+    "lat": 25.7614744,
+    "lng": -80.1928833
   },
   {
     "name": "Krüs Kitchen",
@@ -2220,16 +2220,6 @@
     "lng": -93.2690519
   },
   {
-    "name": "P.S. Steak",
-    "cuisine": "Steakhouse",
-    "neighborhood": "Downtown / Mill District",
-    "city": "Minneapolis",
-    "description": "As the name suggests, P.S. Steak was established to continue the story of the historic space that was once famed La Belle Vie. As Chef Mike DeCamp spent 10 years at the former French restaurant, this will be his homecoming and opportunity to write his own chapter for the space. P.S. Steak disrupts the perceptions of a typical steakhouse while honoring the legacy of one of the great culinary foundations in the Twin Cities. The restaurant features an elevated yet accessible seasonal menu, along with a variety of cuts of meat, dry aged in a display case.The lounge has been given a modern makeover with chic furniture and marble table tops. A selection of living floor plants divides tables to create intimate seating. Bringing warmth to the room, the bar and adjacent fireplace keeps guests cozied up to a menu of progressive cocktails.",
-    "url": "https://www.opentable.com/r/ps-steak-minneapolis",
-    "lat": 44.9760938,
-    "lng": -93.2579189
-  },
-  {
     "name": "Bûcheron",
     "cuisine": "French",
     "neighborhood": "South Minneapolis",
@@ -2238,6 +2228,16 @@
     "url": "https://www.opentable.com/r/bucheron-minneapolis",
     "lat": 44.9790932,
     "lng": -93.2716461
+  },
+  {
+    "name": "P.S. Steak",
+    "cuisine": "Steakhouse",
+    "neighborhood": "Downtown / Mill District",
+    "city": "Minneapolis",
+    "description": "As the name suggests, P.S. Steak was established to continue the story of the historic space that was once famed La Belle Vie. As Chef Mike DeCamp spent 10 years at the former French restaurant, this will be his homecoming and opportunity to write his own chapter for the space. P.S. Steak disrupts the perceptions of a typical steakhouse while honoring the legacy of one of the great culinary foundations in the Twin Cities. The restaurant features an elevated yet accessible seasonal menu, along with a variety of cuts of meat, dry aged in a display case.The lounge has been given a modern makeover with chic furniture and marble table tops. A selection of living floor plants divides tables to create intimate seating. Bringing warmth to the room, the bar and adjacent fireplace keeps guests cozied up to a menu of progressive cocktails.",
+    "url": "https://www.opentable.com/r/ps-steak-minneapolis",
+    "lat": 44.9760938,
+    "lng": -93.2579189
   },
   {
     "name": "Baldamar",
@@ -2270,16 +2270,6 @@
     "lng": -77.4030253
   },
   {
-    "name": "Oisea Seafood and Steaks",
-    "cuisine": "Steakhouse",
-    "neighborhood": "Fort Myers",
-    "city": "Naples",
-    "description": "Oise is a Italian restaurant with Japanese inspirations, this concept is lead by Miami based and James Beard Award-nominated Chef Brad Kilgore! Blending the precision of Italian traditional dishes that we all know and love with a fun and delicious Japanese touch. Our sushi program compliments the menu along with a wonderful offering of grilled items from our Yakitori style grill station. Overall if you are looking for a new, delicious experience in downtown Ft. Myers we are the location for you. Signature dishes like the Truffle Sesame Carbonara and Chicken Parm katsu showcase our commitment exciting flavors and Chef Brads takes on Classics. The cocktail program is unlike any other in the area, hand made from scratch infusions and syrups to create a specialty list alongside classics cocktails will complete the wonderful Oise dining experience.",
-    "url": "https://www.opentable.com/r/oise-ristorante-fort-myers",
-    "lat": null,
-    "lng": null
-  },
-  {
     "name": "Ocean Prime - Naples",
     "cuisine": "Seafood",
     "neighborhood": "Naples",
@@ -2288,6 +2278,16 @@
     "url": "https://www.opentable.com/r/ocean-prime-naples",
     "lat": 26.1417126,
     "lng": -81.7976988
+  },
+  {
+    "name": "Oisea Seafood and Steaks",
+    "cuisine": "Steakhouse",
+    "neighborhood": "Fort Myers",
+    "city": "Naples",
+    "description": "Oise is a Italian restaurant with Japanese inspirations, this concept is lead by Miami based and James Beard Award-nominated Chef Brad Kilgore! Blending the precision of Italian traditional dishes that we all know and love with a fun and delicious Japanese touch. Our sushi program compliments the menu along with a wonderful offering of grilled items from our Yakitori style grill station. Overall if you are looking for a new, delicious experience in downtown Ft. Myers we are the location for you. Signature dishes like the Truffle Sesame Carbonara and Chicken Parm katsu showcase our commitment exciting flavors and Chef Brads takes on Classics. The cocktail program is unlike any other in the area, hand made from scratch infusions and syrups to create a specialty list alongside classics cocktails will complete the wonderful Oise dining experience.",
+    "url": "https://www.opentable.com/r/oise-ristorante-fort-myers",
+    "lat": null,
+    "lng": null
   },
   {
     "name": "Bicyclette Cookshop",
@@ -2324,18 +2324,8 @@
     "cuisine": "American",
     "neighborhood": "The Gulch & North Gulch",
     "city": "Nashville",
-    "description": "We offer limited reservations and operate primarily on a first-come, first-served basis with seats available each night for walk-ins. We accept reservations for parties up to 10 guests. Sixteen years and countless cocktails later, The Patterson House begins its next chapter atop The Bill Voorhees Building on 8th Avenue South. A pioneer of Nashville’s cocktail culture since 2009, The Patterson House continues to deliver its signature blend of tradition and innovation now through two dynamic drink menus: \"The Short List\" a modern menu of frequently changing original cocktails, and \"The Long Menu\" honoring The Patterson House's history with 100+ cocktails from the past 17 years, plus a curated non-alcoholic list, wine and beer.To match this breadth behind the bar, the food from the kitchen brings a more plentiful array of dishes designed for both snacking and full meals, all thoughtfully created to be shared, and complement the bar’s ever-evolving menu.",
+    "description": "Seventeen years and countless cocktails later, The Patterson House is now located at 700 8th Avenue South on the 5th Floor of The Equinox Building.  A pioneer of Nashville’s cocktail culture since 2009, The Patterson House continues to deliver its signature blend of tradition and innovation now through two dynamic drink menus: \"The Short List\" a modern menu of frequently changing original cocktails, and \"The Long Menu\" honoring The Patterson House's history featuring recipes and drinks from our past.  We also offer a curated non-alcoholic list, wine and beer.  Our kitchen opens at 5pm daily offering an array of dishes designed for snacking and full meals.  All thoughtfully created to complement the bar’s ever-evolving menu..  We offer limited reservations and operate primarily on a first-come, first-served basis with seats available each night for walk-ins. We accept reservations for parties up to 8 guests.",
     "url": "https://www.opentable.com/r/the-patterson-house-nashville",
-    "lat": null,
-    "lng": null
-  },
-  {
-    "name": "The Catbird Seat",
-    "cuisine": "Contemporary American",
-    "neighborhood": "The Gulch & North Gulch",
-    "city": "Nashville",
-    "description": "**January reservations will open Tuesday, December 1st at at 12:00pm**  We accept parties of 1-4 guests by reservation only.   The award-winning MICHELIN-starred The Catbird Seat now welcomes guests to its beautiful new home on the fifth floor inside The Bill Voorhees Building on 8th Avenue South. Join Chefs Tiffani Ortiz and Andy Doubrava for an innovative, playful, and seasonal multi-course tasting menu rooted in bold creativity. Thoughtfully curated alcoholic and non-alcoholic beverage pairings, along with cocktails and wine, are available to order during your experience.  Dinner is $195 per person plus beverages, gratuity, and tax.   Food allergies must be communicated to The Catbird Seat when making your reservation.  We do accommodate vegetarian diets but require advance notice.  We CANNOT accommodate vegan diets, mushroom allergies, or dairy allergies. Come early or stay late, and visit The Patterson House, our adjoining cocktail bar, for a pre- or post-dinner drink.",
-    "url": "https://www.opentable.com/r/the-catbird-seat",
     "lat": null,
     "lng": null
   },
@@ -2350,6 +2340,16 @@
     "lng": -93.855971
   },
   {
+    "name": "The Catbird Seat",
+    "cuisine": "Contemporary American",
+    "neighborhood": "The Gulch & North Gulch",
+    "city": "Nashville",
+    "description": "**January reservations will open Tuesday, December 1st at at 12:00pm**  We accept parties of 1-4 guests by reservation only.   The award-winning MICHELIN-starred The Catbird Seat now welcomes guests to its beautiful new home on the fifth floor inside The Bill Voorhees Building on 8th Avenue South. Join Chefs Tiffani Ortiz and Andy Doubrava for an innovative, playful, and seasonal multi-course tasting menu rooted in bold creativity. Thoughtfully curated alcoholic and non-alcoholic beverage pairings, along with cocktails and wine, are available to order during your experience.  Dinner is $195 per person plus beverages, gratuity, and tax.   Food allergies must be communicated to The Catbird Seat when making your reservation.  We do accommodate vegetarian diets but require advance notice.  We CANNOT accommodate vegan diets, mushroom allergies, or dairy allergies. Come early or stay late, and visit The Patterson House, our adjoining cocktail bar, for a pre- or post-dinner drink.",
+    "url": "https://www.opentable.com/r/the-catbird-seat",
+    "lat": null,
+    "lng": null
+  },
+  {
     "name": "Kisser",
     "cuisine": "Japanese",
     "neighborhood": "Talbot's Corner",
@@ -2360,16 +2360,6 @@
     "lng": null
   },
   {
-    "name": "Henrietta Red",
-    "cuisine": "American",
-    "neighborhood": "Germantown",
-    "city": "Nashville",
-    "description": "Located in Nashville's Germantown neighborhood, Henrietta Red is an acclaimed oyster bar and restaurant. It boasts a welcoming barroom, spacious dining room, oyster bar, and a temperature-controlled, enclosed patio.Henrietta Red’s approach to dining centers on fresh, seasonal dishes intended for sharing, fostering an inviting atmosphere ideal for meals with familiar and new friends. Our menu highlights local TN produce and responsibly sourced seafood, offering an extensive variety of oysters from coast to coast. Henrietta Red was named one of America’s 50 Best New Restaurants by Bon Appétit, one of GQ’s Best New Restaurants in America, and a James Beard Foundation Awards Semifinalist for Best New Restaurant in 2018. Chef Julia has been recognized as one of the Best Young Chefs in America by Robb Report and as one of Food & Wine Magazine’s Best New Chefs in 2018. She was also a 2019 semifinalist and 2020 Nominee for Best Chef: Southeast by the James Beard Foundation Awards.",
-    "url": "https://www.opentable.com/r/henrietta-red-nashville-3",
-    "lat": 36.1760498,
-    "lng": -86.7867204
-  },
-  {
     "name": "Peninsula",
     "cuisine": "Modern European",
     "neighborhood": "East Nashville",
@@ -2378,6 +2368,16 @@
     "url": "https://www.opentable.com/r/peninsula-nashville",
     "lat": 36.1725564,
     "lng": -86.7597205
+  },
+  {
+    "name": "Henrietta Red",
+    "cuisine": "American",
+    "neighborhood": "Germantown",
+    "city": "Nashville",
+    "description": "Located in Nashville's Germantown neighborhood, Henrietta Red is an acclaimed oyster bar and restaurant. It boasts a welcoming barroom, spacious dining room, oyster bar, and a temperature-controlled, enclosed patio.Henrietta Red’s approach to dining centers on fresh, seasonal dishes intended for sharing, fostering an inviting atmosphere ideal for meals with familiar and new friends. Our menu highlights local TN produce and responsibly sourced seafood, offering an extensive variety of oysters from coast to coast. Henrietta Red was named one of America’s 50 Best New Restaurants by Bon Appétit, one of GQ’s Best New Restaurants in America, and a James Beard Foundation Awards Semifinalist for Best New Restaurant in 2018. Chef Julia has been recognized as one of the Best Young Chefs in America by Robb Report and as one of Food & Wine Magazine’s Best New Chefs in 2018. She was also a 2019 semifinalist and 2020 Nominee for Best Chef: Southeast by the James Beard Foundation Awards.",
+    "url": "https://www.opentable.com/r/henrietta-red-nashville-3",
+    "lat": 36.1760498,
+    "lng": -86.7867204
   },
   {
     "name": "Bad Idea",
@@ -2470,16 +2470,6 @@
     "lng": -75.2265757
   },
   {
-    "name": "Musaafer - New York",
-    "cuisine": "Indian",
-    "neighborhood": "TriBeCa",
-    "city": "New Jersey",
-    "description": "Musaafer, meaning traveller, is a dining experience set in opulent space showcasing the art and architecture of India. Chef was sent on an ambitious task of traveling all the states of India; gathering stories and experiences along the way and bringing home age-old regional recipes, which have been translated into our eclectic menu, making the journey an integral part of our menu and regional offerings. You will find Musaafer in the heart of TriBeCa, an opulent Indian restaurant with stunning interiors, custom made and shipped from India. Guests are treated to unforgettable Indian cuisine, a world-class wine program and unparalleled hospitality.Please note our policy regarding children dining at Musaafer: our dining room is designed to welcome children over the age of 10",
-    "url": "https://www.opentable.com/r/musaafer-new-york-new-york-city",
-    "lat": 39.328581,
-    "lng": -74.5200168
-  },
-  {
     "name": "Momofuku Noodle Bar - Uptown",
     "cuisine": "Asian",
     "neighborhood": "Midtown",
@@ -2490,12 +2480,22 @@
     "lng": -74.4280557
   },
   {
-    "name": "Quality Italian - New York",
-    "cuisine": "Italian",
+    "name": "Musaafer - New York",
+    "cuisine": "Indian",
+    "neighborhood": "TriBeCa",
+    "city": "New Jersey",
+    "description": "Musaafer, meaning traveller, is a dining experience set in opulent space showcasing the art and architecture of India. Chef was sent on an ambitious task of traveling all the states of India; gathering stories and experiences along the way and bringing home age-old regional recipes, which have been translated into our eclectic menu, making the journey an integral part of our menu and regional offerings. You will find Musaafer in the heart of TriBeCa, an opulent Indian restaurant with stunning interiors, custom made and shipped from India. Guests are treated to unforgettable Indian cuisine, a world-class wine program and unparalleled hospitality.Please note our policy regarding children dining at Musaafer: our dining room is designed to welcome children over the age of 10",
+    "url": "https://www.opentable.com/r/musaafer-new-york-new-york-city",
+    "lat": 39.328581,
+    "lng": -74.5200168
+  },
+  {
+    "name": "Quality Meats",
+    "cuisine": "American",
     "neighborhood": "Midtown West",
     "city": "New Jersey",
-    "description": "Quality Italian is New York's best steakhouse. Our renowned steak and delicious Italian food make us a popular destination for folks seeking a great meal.  Whether you are looking for a wonderful lunch or an inviting brunch, we provide an outstanding dining experience. Visit us today to experience the best steak and Italian food in New York for yourself. Located in Midtown Manhattan near Central Park, MOMA, Carnegie Hall, Rockefeller Center, Radio City Music Hall, and Times Square, Quality Italian is the best restaurant in Midtown Manhattan and NYC.",
-    "url": "https://www.opentable.com/r/quality-italian-new-york",
+    "description": "Quality Meats is the best steakhouse in New York City. Located in Midtown Manhattan near Central Park, MOMA, Carnegie Hall, Rockefeller Center, Radio City Music Hall, and Times Square, Quality Meats  features modern interpretations of familiar dishes and flavor combinations, resulting in unique tastes, innovative presentations, and a distinctive Quality Meats style. The warm, industrial décor by award-winning designers AvroKO draws on cues from traditional New York City family-owned butcher shops, in the use of warm wood, stainless steel, and white marble.",
+    "url": "https://www.opentable.com/r/quality-meats-new-york",
     "lat": 40.8822725,
     "lng": -74.035734
   },
@@ -2508,16 +2508,6 @@
     "url": "https://www.opentable.com/r/razza-jersey-city",
     "lat": 40.7177283,
     "lng": -74.044202
-  },
-  {
-    "name": "Quality Meats",
-    "cuisine": "American",
-    "neighborhood": "Midtown West",
-    "city": "New Jersey",
-    "description": "Quality Meats is the best steakhouse in New York City. Located in Midtown Manhattan near Central Park, MOMA, Carnegie Hall, Rockefeller Center, Radio City Music Hall, and Times Square, Quality Meats  features modern interpretations of familiar dishes and flavor combinations, resulting in unique tastes, innovative presentations, and a distinctive Quality Meats style. The warm, industrial décor by award-winning designers AvroKO draws on cues from traditional New York City family-owned butcher shops, in the use of warm wood, stainless steel, and white marble.",
-    "url": "https://www.opentable.com/r/quality-meats-new-york",
-    "lat": 40.8822725,
-    "lng": -74.035734
   },
   {
     "name": "Union Square Cafe",
@@ -2540,7 +2530,7 @@
     "lng": -74.047455
   },
   {
-    "name": "Ci Siamo",
+    "name": "Ci Siamo - New York",
     "cuisine": "Italian",
     "neighborhood": "Manhattan West",
     "city": "New Jersey",
@@ -2558,26 +2548,6 @@
     "url": "https://www.opentable.com/r/hawksmoor-new-york",
     "lat": 39.3728452,
     "lng": -74.4494811
-  },
-  {
-    "name": "San Sabino",
-    "cuisine": "Contemporary Italian",
-    "neighborhood": "West Village",
-    "city": "New Jersey",
-    "description": "San Sabino is an Italian-American seafood restaurant from the wife and husband chef team behind Don Angie -- Angie Rito and Scott Tacinelli -- in partnership with Quality Branded.Angie and Scott opened Don Angie in 2018 to tremendous critical acclaim, and quickly became known for boldly unexpected dishes that challenge your perception of traditional Italian-American cooking. Six years later and just a few doors down from Don Angie, they've now opened their second restaurant, San Sabino. Named after Scott’s grandfather (from Sanza, Italy, where most people are named after the patron saint Sabino), San Sabino offers a playful spin on Italian dishes from Shrimp Parm to Pasta Alle Vongole, with bold twists influenced by coastal American cities where many Italians settled, from New Orleans to the Jersey Shore.",
-    "url": "https://www.opentable.com/r/san-sabino-new-york",
-    "lat": 39.5020594,
-    "lng": -75.2265757
-  },
-  {
-    "name": "Momofuku Noodle Bar - East Village",
-    "cuisine": "Asian",
-    "neighborhood": "East Village",
-    "city": "New Jersey",
-    "description": "Momofuku Noodle Bar East Village serves a constantly changing roster of noodles, steamed breads, and daily dishes. We offer reservations and also accept walk-ins. Reservations open 14 days in advance at 10 am. Make sure to keep an eye on our website for today's menu. Noodle Bar offers three large format meals:Fried Chicken Meal: Two whole fried chickens (southern-style and Korean-style) served with scallion pancakes, vegetables and sauces. Available for parties of 4 to 6 people at lunch & dinner. Look for \"Fried Chicken\" when reserving. Fried Chicken & Caviar: Two chickens battered and fried whole, served with caviar, chive crepes, potato chips and sauces. Available for parties of 2 to 4 people at 5pm and 8pm. Look for \"Caviar/Chicken\" when reserving. Whole Suckling Pig: Whole suckling pig platter with ssäm fixings, sausage & bean stew, rice and steamed buns. Available for parties of 6 to 8 people at 5pm everyday. Look for \"Suckling Pig\" when reserving.",
-    "url": "https://www.opentable.com/r/momofuku-noodle-bar-east-village-new-york-2",
-    "lat": 40.0379837,
-    "lng": -74.1698456
   },
   {
     "name": "Twin Tails",
@@ -2600,14 +2570,24 @@
     "lng": -74.4350714
   },
   {
-    "name": "Lady Delilah",
-    "cuisine": "American",
-    "neighborhood": "Chelsea",
+    "name": "Quality Italian - New York",
+    "cuisine": "Italian",
+    "neighborhood": "Midtown West",
     "city": "New Jersey",
-    "description": "Lady Delilah is the evolution of an icon. Rooted in timeless New York glamour, the restaurant pairs refined American cuisine with exceptional cocktails in a setting where live music, impeccable service, and unforgettable evenings unfold. Confident, sophisticated, and unmistakably New York, Lady Delilah is a place where dinner becomes the evening.",
-    "url": "https://www.opentable.com/r/lady-delilah-new-york",
-    "lat": 39.3540164,
-    "lng": -74.4490921
+    "description": "Quality Italian is New York's best steakhouse. Our renowned steak and delicious Italian food make us a popular destination for folks seeking a great meal.  Whether you are looking for a wonderful lunch or an inviting brunch, we provide an outstanding dining experience. Visit us today to experience the best steak and Italian food in New York for yourself. Located in Midtown Manhattan near Central Park, MOMA, Carnegie Hall, Rockefeller Center, Radio City Music Hall, and Times Square, Quality Italian is the best restaurant in Midtown Manhattan and NYC.",
+    "url": "https://www.opentable.com/r/quality-italian-new-york",
+    "lat": 40.8822725,
+    "lng": -74.035734
+  },
+  {
+    "name": "San Sabino",
+    "cuisine": "Contemporary Italian",
+    "neighborhood": "West Village",
+    "city": "New Jersey",
+    "description": "San Sabino is an Italian-American seafood restaurant from the wife and husband chef team behind Don Angie -- Angie Rito and Scott Tacinelli -- in partnership with Quality Branded.Angie and Scott opened Don Angie in 2018 to tremendous critical acclaim, and quickly became known for boldly unexpected dishes that challenge your perception of traditional Italian-American cooking. Six years later and just a few doors down from Don Angie, they've now opened their second restaurant, San Sabino. Named after Scott’s grandfather (from Sanza, Italy, where most people are named after the patron saint Sabino), San Sabino offers a playful spin on Italian dishes from Shrimp Parm to Pasta Alle Vongole, with bold twists influenced by coastal American cities where many Italians settled, from New Orleans to the Jersey Shore.",
+    "url": "https://www.opentable.com/r/san-sabino-new-york",
+    "lat": 39.5020594,
+    "lng": -75.2265757
   },
   {
     "name": "Graciela",
@@ -2620,14 +2600,14 @@
     "lng": -75.2265757
   },
   {
-    "name": "Muku",
-    "cuisine": "Japanese",
-    "neighborhood": "TriBeCa",
+    "name": "Lady Delilah",
+    "cuisine": "American",
+    "neighborhood": "Chelsea",
     "city": "New Jersey",
-    "description": "Muku (“無垢”), meaning “purity” or “innocence,” is a Japanese restaurant in New York City led by award-winning Chef Manabu Asanuma, whose experience spans acclaimed kitchens in New York, Japan, and Taiwan. Rooted in seasonality, simplicity, and intention, Muku draws inspiration from kaiseki while celebrating \"goho\" - the five classical techniques of Japanese cooking: raw, grilled, simmered, steamed, and fried. Each dish is crafted with restraint, using only what enhances the true character of the ingredients, resulting in a focused, expressive cuisine that honors tradition while offering a refined, modern Japanese dining experience.Guests are welcome to bring bottles not featured on our beverage list to enjoy with our menu. Corkage is $175 per 720ml sake bottle or 750ml wine bottle, with a limit of two bottle per reservation. Please email us at info@restaurantmuku.nyc to confirm whether we carry a label.",
-    "url": "https://www.opentable.com/r/muku-new-york",
-    "lat": 39.328581,
-    "lng": -74.5200168
+    "description": "Lady Delilah is the evolution of an icon. Rooted in timeless New York glamour, the restaurant pairs refined American cuisine with exceptional cocktails in a setting where live music, impeccable service, and unforgettable evenings unfold. Confident, sophisticated, and unmistakably New York, Lady Delilah is a place where dinner becomes the evening.",
+    "url": "https://www.opentable.com/r/lady-delilah-new-york",
+    "lat": 39.3540164,
+    "lng": -74.4490921
   },
   {
     "name": "The Dining Room at Gramercy Tavern",
@@ -2660,36 +2640,6 @@
     "lng": -74.4494811
   },
   {
-    "name": "Quality Bistro",
-    "cuisine": "American",
-    "neighborhood": "Midtown West",
-    "city": "New Jersey",
-    "description": "Quality Bistro is a bustling brasserie in midtown Manhattan from the team behind Quality Meats and Quality Italian. Quality Bistro offers contemporary takes on bistro classics in a whimsical space serving the best French Onion Soup and Steak Frites in New York City. Located in Midtown Manhattan near Central Park, MOMA, Carnegie Hall, Rockefeller Center, Radio City Music Hall, and Times Square, Quality Bistro is the best restaurant in Midtown Manhattan.",
-    "url": "https://www.opentable.com/r/quality-bistro-new-york",
-    "lat": 40.8822725,
-    "lng": -74.035734
-  },
-  {
-    "name": "Apotheke Chinatown",
-    "cuisine": "Cocktail Bar",
-    "neighborhood": "Chinatown",
-    "city": "New Jersey",
-    "description": "Inspired by the history and rise of the apothecary in Europe as well as the artistic influence of absinthe dens in 19th century Paris, Apothéke is the first of its kind. The entire experience from wandering down a hidden street to find the entrance, to tasting the first sip of a specialty cocktail made with exotic herbs and fruits – is a pleasure. At Apothéke, the presentation of a cocktail is just as dramatic as the cocktail itself. The bar is no longer a bar. It’s a stage. A chemistry lab. A theatre. A unique-shaped Austrian crystal glass is carefully selected for each cocktail, and into it, is poured a beautiful, jewel-colored liquid. This is much more than a cocktail bar – this is a cocktail apothecary.",
-    "url": "https://www.opentable.com/r/apotheke-chinatown-new-york",
-    "lat": 40.741262,
-    "lng": -74.1685023
-  },
-  {
-    "name": "Casa Mono",
-    "cuisine": "Spanish",
-    "neighborhood": "Union Square",
-    "city": "New Jersey",
-    "description": "Casa Mono and its sister restaurant, Bar Jamon, are located next to each other on Irving Place and 17th Street, just east of Union Square. Awarded three stars from The New York Times in 2015 and a Michelin Star in 2009 (and every year since), Casa Mono is a tapas bar restaurant inspired by the cooking of Spain’s Costa Brava.***Keeping our guests and staff safe is our number one priority.We are strictly following CDC, OSHA and NYC Health Department guidelines.***",
-    "url": "https://www.opentable.com/r/casa-mono-new-york",
-    "lat": 40.6587139,
-    "lng": -74.2023671
-  },
-  {
     "name": "Sunn's",
     "cuisine": "Korean",
     "neighborhood": "Chinatown",
@@ -2700,12 +2650,42 @@
     "lng": -74.1685023
   },
   {
-    "name": "Parcelle Chinatown",
-    "cuisine": "Bar / Lounge / Bottle Service",
+    "name": "Muku",
+    "cuisine": "Japanese",
+    "neighborhood": "TriBeCa",
+    "city": "New Jersey",
+    "description": "Muku (“無垢”), meaning “purity” or “innocence,” is a Japanese restaurant in New York City led by award-winning Chef Manabu Asanuma, whose experience spans acclaimed kitchens in New York, Japan, and Taiwan. Rooted in seasonality, simplicity, and intention, Muku draws inspiration from kaiseki while celebrating \"goho\" - the five classical techniques of Japanese cooking: raw, grilled, simmered, steamed, and fried. Each dish is crafted with restraint, using only what enhances the true character of the ingredients, resulting in a focused, expressive cuisine that honors tradition while offering a refined, modern Japanese dining experience.Guests are welcome to bring bottles not featured on our beverage list to enjoy with our menu. Corkage is $175 per 720ml sake bottle or 750ml wine bottle, with a limit of two bottle per reservation. Please email us at info@restaurantmuku.nyc to confirm whether we carry a label.",
+    "url": "https://www.opentable.com/r/muku-new-york",
+    "lat": 39.328581,
+    "lng": -74.5200168
+  },
+  {
+    "name": "Quality Bistro",
+    "cuisine": "American",
+    "neighborhood": "Midtown West",
+    "city": "New Jersey",
+    "description": "Quality Bistro is a bustling brasserie in midtown Manhattan from the team behind Quality Meats and Quality Italian. Quality Bistro offers contemporary takes on bistro classics in a whimsical space serving the best French Onion Soup and Steak Frites in New York City. Located in Midtown Manhattan near Central Park, MOMA, Carnegie Hall, Rockefeller Center, Radio City Music Hall, and Times Square, Quality Bistro is the best restaurant in Midtown Manhattan.",
+    "url": "https://www.opentable.com/r/quality-bistro-new-york",
+    "lat": 40.8822725,
+    "lng": -74.035734
+  },
+  {
+    "name": "Momofuku Noodle Bar - East Village",
+    "cuisine": "Asian",
+    "neighborhood": "East Village",
+    "city": "New Jersey",
+    "description": "Momofuku Noodle Bar East Village serves a constantly changing roster of noodles, steamed breads, and daily dishes. We offer reservations and also accept walk-ins. Reservations open 14 days in advance at 10 am. Make sure to keep an eye on our website for today's menu. Noodle Bar offers three large format meals:Fried Chicken Meal: Two whole fried chickens (southern-style and Korean-style) served with scallion pancakes, vegetables and sauces. Available for parties of 4 to 6 people at lunch & dinner. Look for \"Fried Chicken\" when reserving. Fried Chicken & Caviar: Two chickens battered and fried whole, served with caviar, chive crepes, potato chips and sauces. Available for parties of 2 to 4 people at 5pm and 8pm. Look for \"Caviar/Chicken\" when reserving. Whole Suckling Pig: Whole suckling pig platter with ssäm fixings, sausage & bean stew, rice and steamed buns. Available for parties of 6 to 8 people at 5pm everyday. Look for \"Suckling Pig\" when reserving.",
+    "url": "https://www.opentable.com/r/momofuku-noodle-bar-east-village-new-york-2",
+    "lat": 40.0379837,
+    "lng": -74.1698456
+  },
+  {
+    "name": "Apotheke Chinatown",
+    "cuisine": "Cocktail Bar",
     "neighborhood": "Chinatown",
     "city": "New Jersey",
-    "description": "Parcelle Chinatown, located at 135 Division Street, is a great spot for dinner or a casual wine-and-snack hangout, and if you're feeling spontaneous, there's always room for walk-ins.The upstairs main room features vintage furniture and cozy seating. Known for their robust wine list that highlights both classics and unique finds.Downstairs, you'll find their Studio Room, an intimate venue used for private events. When not booked, it transforms into a cocktail bar open to the public Thursday through Saturday.",
-    "url": "https://www.opentable.com/r/parcelle-chinatown",
+    "description": "Inspired by the history and rise of the apothecary in Europe as well as the artistic influence of absinthe dens in 19th century Paris, Apothéke is the first of its kind. The entire experience from wandering down a hidden street to find the entrance, to tasting the first sip of a specialty cocktail made with exotic herbs and fruits – is a pleasure. At Apothéke, the presentation of a cocktail is just as dramatic as the cocktail itself. The bar is no longer a bar. It’s a stage. A chemistry lab. A theatre. A unique-shaped Austrian crystal glass is carefully selected for each cocktail, and into it, is poured a beautiful, jewel-colored liquid. This is much more than a cocktail bar – this is a cocktail apothecary.",
+    "url": "https://www.opentable.com/r/apotheke-chinatown-new-york",
     "lat": 40.741262,
     "lng": -74.1685023
   },
@@ -2720,14 +2700,24 @@
     "lng": null
   },
   {
-    "name": "l'abeille",
-    "cuisine": "French",
-    "neighborhood": "TriBeCa",
+    "name": "Parcelle Chinatown",
+    "cuisine": "Bar / Lounge / Bottle Service",
+    "neighborhood": "Chinatown",
     "city": "New Jersey",
-    "description": "Nestled on a charming Tribeca cobblestone street corner, l’abeille is an intimate sanctuary where French culinary artistry meets Japanese finesse. With only 48 seats, this hidden gem captivates diners with its seasonal Chef’s Tasting Menu, meticulously crafted by the visionary Chef Mitsunobu Nagae. Drawing on his rich experience from Michelin-starred establishments in Tokyo, Paris, and New York, including a recent tenure as Chef de Cuisine at Shun in Midtown Manhattan, Chef Mitsu curates a symphony of flavors that transcend borders.At l’abeille, guests experience a harmonious blend of French sophistication and Japanese precision. Complementing the exquisite tasting menu is a rotating selection of seasonal a-la-carte dishes, thoughtfully paired with selections from the wine cellar and a captivating cocktail program. Immerse yourself in an unparalleled dining experience at l’abeille, where each dish tells a story and every moment is a celebration of culinary excellence.",
-    "url": "https://www.opentable.com/r/labeille-new-york",
-    "lat": 39.328581,
-    "lng": -74.5200168
+    "description": "Parcelle Chinatown, located at 135 Division Street, is a great spot for dinner or a casual wine-and-snack hangout, and if you're feeling spontaneous, there's always room for walk-ins.The upstairs main room features vintage furniture and cozy seating. Known for their robust wine list that highlights both classics and unique finds.Downstairs, you'll find their Studio Room, an intimate venue used for private events. When not booked, it transforms into a cocktail bar open to the public Thursday through Saturday.",
+    "url": "https://www.opentable.com/r/parcelle-chinatown",
+    "lat": 40.741262,
+    "lng": -74.1685023
+  },
+  {
+    "name": "Casa Mono",
+    "cuisine": "Spanish",
+    "neighborhood": "Union Square",
+    "city": "New Jersey",
+    "description": "Casa Mono and its sister restaurant, Bar Jamon, are located next to each other on Irving Place and 17th Street, just east of Union Square. Awarded three stars from The New York Times in 2015 and a Michelin Star in 2009 (and every year since), Casa Mono is a tapas bar restaurant inspired by the cooking of Spain’s Costa Brava.***Keeping our guests and staff safe is our number one priority.We are strictly following CDC, OSHA and NYC Health Department guidelines.***",
+    "url": "https://www.opentable.com/r/casa-mono-new-york",
+    "lat": 40.6587139,
+    "lng": -74.2023671
   },
   {
     "name": "Potluck Club",
@@ -2740,6 +2730,16 @@
     "lng": -74.1685023
   },
   {
+    "name": "Tolo",
+    "cuisine": "Chinese",
+    "neighborhood": "Lower East Side",
+    "city": "New Jersey",
+    "description": "Tolo is a restaurant by Ron Yan, a Chinese chef that has spent the past decade working in NYC’s culinary scene. Tolo’s menu features a range of dishes from raw seafood to rice and noodles to sweet & sour crispy fish amidst vintage furniture and the backdrop of the open kitchen. Since then, it has earned recognition from Esquire’s Best New Restaurants in America, The Infatuation’s Best New Restaurants in NYC, and the Michelin Guide.The wide-ranging wine list with over 300 selections is curated by Parcelle. It spotlights natural producers as well as a deep bench of traditional collectibles. The contact phone number is TEXT ONLY. All large parties of 7 - 16 people are subject to the prix-fixe menu.",
+    "url": "https://www.opentable.com/r/tolo-new-york",
+    "lat": null,
+    "lng": null
+  },
+  {
     "name": "Kabawa",
     "cuisine": "Caribbean",
     "neighborhood": "East Village",
@@ -2750,24 +2750,14 @@
     "lng": -74.1698456
   },
   {
-    "name": "Joseph Leonard",
-    "cuisine": "American",
-    "neighborhood": "West Village",
+    "name": "l'abeille",
+    "cuisine": "French",
+    "neighborhood": "TriBeCa",
     "city": "New Jersey",
-    "description": "In its bright and airy modern bistro, Joseph Leonard serves modern American fare with a rustic twist. Appetizers include a charcuterie board with meats and cheeses, caramelized cauliflower with mustard vinaigrette and grilled asparagus with shrimp. Popular entr&eacute;e items, such as the roasted chicken with English peas, steamed mussels topped with bacon in a white wine sauce and hen of the woods mushrooms with potato gnocchi, speak to the variety and high-quality ingredients utilized at Joseph Leonard. In addition to typical items like strawberry shortcake and chocolate mousse cake, a gourmet selection of cheeses are on the dessert menu.\n\nCraft beer and specialty cocktails add to the contemporary feel of Joseph Leonard. Try the gentleman caller, with bourbon, peach tea, lemon and honey for a cool and refreshing addition to your meal.",
-    "url": "https://www.opentable.com/r/joseph-leonard-new-york",
-    "lat": 39.5020594,
-    "lng": -75.2265757
-  },
-  {
-    "name": "Tolo",
-    "cuisine": "Chinese",
-    "neighborhood": "Lower East Side",
-    "city": "New Jersey",
-    "description": "Tolo is a restaurant by Ron Yan, a Chinese chef that has spent the past decade working in NYC’s culinary scene. Tolo’s menu features a range of dishes from raw seafood to rice and noodles to sweet & sour crispy fish amidst vintage furniture and the backdrop of the open kitchen. Since then, it has earned recognition from Esquire’s Best New Restaurants in America, The Infatuation’s Best New Restaurants in NYC, and the Michelin Guide.The wide-ranging wine list with over 300 selections is curated by Parcelle. It spotlights natural producers as well as a deep bench of traditional collectibles. The contact phone number is TEXT ONLY. All large parties of 7 - 16 people are subject to the prix-fixe menu.",
-    "url": "https://www.opentable.com/r/tolo-new-york",
-    "lat": null,
-    "lng": null
+    "description": "Nestled on a charming Tribeca cobblestone street corner, l’abeille is an intimate sanctuary where French culinary artistry meets Japanese finesse. With only 48 seats, this hidden gem captivates diners with its seasonal Chef’s Tasting Menu, meticulously crafted by the visionary Chef Mitsunobu Nagae. Drawing on his rich experience from Michelin-starred establishments in Tokyo, Paris, and New York, including a recent tenure as Chef de Cuisine at Shun in Midtown Manhattan, Chef Mitsu curates a symphony of flavors that transcend borders.At l’abeille, guests experience a harmonious blend of French sophistication and Japanese precision. Complementing the exquisite tasting menu is a rotating selection of seasonal a-la-carte dishes, thoughtfully paired with selections from the wine cellar and a captivating cocktail program. Immerse yourself in an unparalleled dining experience at l’abeille, where each dish tells a story and every moment is a celebration of culinary excellence.",
+    "url": "https://www.opentable.com/r/labeille-new-york",
+    "lat": 39.328581,
+    "lng": -74.5200168
   },
   {
     "name": "Altro Paradiso",
@@ -2788,6 +2778,16 @@
     "url": "https://www.opentable.com/r/phoenix-palace-new-york",
     "lat": 40.741262,
     "lng": -74.1685023
+  },
+  {
+    "name": "Joseph Leonard",
+    "cuisine": "American",
+    "neighborhood": "West Village",
+    "city": "New Jersey",
+    "description": "In its bright and airy modern bistro, Joseph Leonard serves modern American fare with a rustic twist. Appetizers include a charcuterie board with meats and cheeses, caramelized cauliflower with mustard vinaigrette and grilled asparagus with shrimp. Popular entr&eacute;e items, such as the roasted chicken with English peas, steamed mussels topped with bacon in a white wine sauce and hen of the woods mushrooms with potato gnocchi, speak to the variety and high-quality ingredients utilized at Joseph Leonard. In addition to typical items like strawberry shortcake and chocolate mousse cake, a gourmet selection of cheeses are on the dessert menu.\n\nCraft beer and specialty cocktails add to the contemporary feel of Joseph Leonard. Try the gentleman caller, with bourbon, peach tea, lemon and honey for a cool and refreshing addition to your meal.",
+    "url": "https://www.opentable.com/r/joseph-leonard-new-york",
+    "lat": 39.5020594,
+    "lng": -75.2265757
   },
   {
     "name": "bōm",
@@ -2840,16 +2840,6 @@
     "lng": -75.2265757
   },
   {
-    "name": "Limusina",
-    "cuisine": "Mexican",
-    "neighborhood": "Hudson Yards",
-    "city": "New Jersey",
-    "description": "A new Mexican restaurant from Quality Branded, now open at the corner of 34th and Ninth",
-    "url": "https://www.opentable.com/r/limusina-new-york",
-    "lat": null,
-    "lng": null
-  },
-  {
     "name": "Mitsuru",
     "cuisine": "Japanese",
     "neighborhood": "Greenwich Village",
@@ -2860,14 +2850,14 @@
     "lng": -74.4159375
   },
   {
-    "name": "Bar Miller",
-    "cuisine": "Sushi",
-    "neighborhood": "East Village",
+    "name": "Limusina",
+    "cuisine": "Mexican",
+    "neighborhood": "Hudson Yards",
     "city": "New Jersey",
-    "description": "Nestled in an intimate space in the East Village, Bar Miller is the showcase omakase restaurant from the sushi concept Rosella. Just a few blocks away, our 8-seat sushi bar is seated twice nightly for a tasting menu that features local, sustainably-sourced ingredients.Domestic beer, wine, and cider shape a drink program that stays true to our approach to the menu, while the sake list highlights Brooklyn-based breweries and less conventional styles from Japan.Bar Miller happily accommodates solo diners. Please email info@barmiller with your reservation request and we will follow up!",
-    "url": "https://www.opentable.com/r/bar-miller-new-york",
-    "lat": 40.0379837,
-    "lng": -74.1698456
+    "description": "A new Mexican restaurant from Quality Branded, now open at the corner of 34th and Ninth",
+    "url": "https://www.opentable.com/r/limusina-new-york",
+    "lat": null,
+    "lng": null
   },
   {
     "name": "Calabash",
@@ -2880,6 +2870,26 @@
     "lng": -75.2265757
   },
   {
+    "name": "The Modern",
+    "cuisine": "Contemporary American",
+    "neighborhood": "Midtown",
+    "city": "New Jersey",
+    "description": "The Modern is a two Michelin-starred contemporary American restaurant located within the MoMA, overlooking the Abby Aldrich Rockefeller Sculpture Garden. The Modern’s seasonal tasting menus, curated by Executive Chef Thomas Allan, are complemented by an award-winning bar and wine program.Part of Danny Meyer’s Union Square Hospitality Group and a member of Relais & Châteaux.",
+    "url": "https://www.opentable.com/r/the-modern-dining-room",
+    "lat": 39.362168,
+    "lng": -74.4280557
+  },
+  {
+    "name": "Bar Miller",
+    "cuisine": "Sushi",
+    "neighborhood": "East Village",
+    "city": "New Jersey",
+    "description": "Nestled in an intimate space in the East Village, Bar Miller is the showcase omakase restaurant from the sushi concept Rosella. Just a few blocks away, our 8-seat sushi bar is seated twice nightly for a tasting menu that features local, sustainably-sourced ingredients.Domestic beer, wine, and cider shape a drink program that stays true to our approach to the menu, while the sake list highlights Brooklyn-based breweries and less conventional styles from Japan.Bar Miller happily accommodates solo diners. Please email info@barmiller with your reservation request and we will follow up!",
+    "url": "https://www.opentable.com/r/bar-miller-new-york",
+    "lat": 40.0379837,
+    "lng": -74.1698456
+  },
+  {
     "name": "Bar Kabawa",
     "cuisine": "Caribbean",
     "neighborhood": "East Village",
@@ -2890,12 +2900,12 @@
     "lng": -74.1698456
   },
   {
-    "name": "The Modern",
-    "cuisine": "Contemporary American",
+    "name": "Apotheke NoMad",
+    "cuisine": "Cocktail Bar",
     "neighborhood": "Midtown",
     "city": "New Jersey",
-    "description": "The Modern is a two Michelin-starred contemporary American restaurant located within the MoMA, overlooking the Abby Aldrich Rockefeller Sculpture Garden. The Modern’s seasonal tasting menus, curated by Executive Chef Thomas Allan, are complemented by an award-winning bar and wine program.Part of Danny Meyer’s Union Square Hospitality Group and a member of Relais & Châteaux.",
-    "url": "https://www.opentable.com/r/the-modern-dining-room",
+    "description": "Apotheke NoMad is the award-winning, world-renowned third location from the cocktail institution that has been a celebrated name in the New York and Los Angeles cocktail scene since 2008. Inspired by the history and rise of the apothecary in Europe as well as the artistic influence of absinthe dens in 19th century Paris, the NoMad location continues the tradition of elevating the cocktail experience. Mixing classic and modern culinary techniques with the power of botanicals and plants, Apotheke has pioneered the garden-to-glass movement, with an ambiance to match.  The jaw-dropping, bi-level space infuses design elements that look to the future while calling to the past. Stunning stained glass, deep dark wood, and rich underlit marble adorns the cellar space, as well as the exclusive penthouse and heated, glass-enclosed convertible rooftop terrace with magnificent views of the surrounding NYC skyline. This is much more than a cocktail bar - this is a cocktail apothecary.",
+    "url": "https://www.opentable.com/r/apotheke-nomad-new-york",
     "lat": 39.362168,
     "lng": -74.4280557
   },
@@ -2910,16 +2920,6 @@
     "lng": null
   },
   {
-    "name": "Blu on the Hudson",
-    "cuisine": "Contemporary American",
-    "neighborhood": "Weehawken",
-    "city": "New Jersey",
-    "description": "Blu On The Hudson, perched on the Weehawken waterfront, is repeatedly hailed by guests as one of the most spectacular dining experiences in the New York & New Jersey area. Its soaring floor-to-ceiling windows frame uninterrupted, million-dollar views of the Manhattan skyline that many reviewers swear beat anything in the city itself—sunsets and city lights reflecting on the Hudson create pure magic. The sleek, modern 16,000-square-foot space feels upscale yet warm, with a lively bar, live DJ on weekends, and service that’s attentive without being stuffy. Food lovers rave about the inventive contemporary American menu: perfectly cooked steaks, handmade pastas, chilled seafood towers, and truly outstanding sushi. with the freshest options. Cocktails arrive as a mini show—smoke, fire, glowing orbs. Guests call it “romantic perfection,” “a hidden gem,” and “worth every penny and the ferry ride across the river”—an elegant, delicious escape that leaves everyone enchanted.",
-    "url": "https://www.opentable.com/r/blu-on-the-hudson-weehawken",
-    "lat": 40.7695457,
-    "lng": -74.0204177
-  },
-  {
     "name": "Mike's Bistro - UES",
     "cuisine": "Kosher",
     "neighborhood": "Midtown East",
@@ -2930,6 +2930,16 @@
     "lng": null
   },
   {
+    "name": "Blu on the Hudson",
+    "cuisine": "Contemporary American",
+    "neighborhood": "Weehawken",
+    "city": "New Jersey",
+    "description": "Blu On The Hudson, perched on the Weehawken waterfront, is repeatedly hailed by guests as one of the most spectacular dining experiences in the New York & New Jersey area. Its soaring floor-to-ceiling windows frame uninterrupted, million-dollar views of the Manhattan skyline that many reviewers swear beat anything in the city itself—sunsets and city lights reflecting on the Hudson create pure magic. The sleek, modern 16,000-square-foot space feels upscale yet warm, with a lively bar, live DJ on weekends, and service that’s attentive without being stuffy. Food lovers rave about the inventive contemporary American menu: perfectly cooked steaks, handmade pastas, chilled seafood towers, and truly outstanding sushi. with the freshest options. Cocktails arrive as a mini show—smoke, fire, glowing orbs. Guests call it “romantic perfection,” “a hidden gem,” and “worth every penny and the ferry ride across the river”—an elegant, delicious escape that leaves everyone enchanted.",
+    "url": "https://www.opentable.com/r/blu-on-the-hudson-weehawken",
+    "lat": 40.7695457,
+    "lng": -74.0204177
+  },
+  {
     "name": "Drift Restaurant & Bar",
     "cuisine": "Contemporary American",
     "neighborhood": "Weehawken",
@@ -2938,16 +2948,6 @@
     "url": "https://www.opentable.com/r/drift-restaurant-and-bar-weehawken",
     "lat": 40.7695457,
     "lng": -74.0204177
-  },
-  {
-    "name": "Apotheke NoMad",
-    "cuisine": "Cocktail Bar",
-    "neighborhood": "Midtown",
-    "city": "New Jersey",
-    "description": "Apotheke NoMad is the award-winning, world-renowned third location from the cocktail institution that has been a celebrated name in the New York and Los Angeles cocktail scene since 2008. Inspired by the history and rise of the apothecary in Europe as well as the artistic influence of absinthe dens in 19th century Paris, the NoMad location continues the tradition of elevating the cocktail experience. Mixing classic and modern culinary techniques with the power of botanicals and plants, Apotheke has pioneered the garden-to-glass movement, with an ambiance to match.  The jaw-dropping, bi-level space infuses design elements that look to the future while calling to the past. Stunning stained glass, deep dark wood, and rich underlit marble adorns the cellar space, as well as the exclusive penthouse and heated, glass-enclosed convertible rooftop terrace with magnificent views of the surrounding NYC skyline. This is much more than a cocktail bar - this is a cocktail apothecary.",
-    "url": "https://www.opentable.com/r/apotheke-nomad-new-york",
-    "lat": 39.362168,
-    "lng": -74.4280557
   },
   {
     "name": "Brennan's",
@@ -2970,16 +2970,6 @@
     "lng": -90.0687725
   },
   {
-    "name": "Jewel of the South",
-    "cuisine": "Creole / Cajun / Southern",
-    "neighborhood": "French Quarter",
-    "city": "New Orleans",
-    "description": "Borrowing its name from an influential 1850s-vintage bar in the Central Business District, this pub-like tavern  (with courtyard) occupies an old brick Creole cottage in the French Quarter, where well-known local bartender Chris Hannah serves up cocktails both classic and contemporary. Chris Reis runs the kitchen.Accolades include James Beard, World 50 Best, Art of Hospitality, Best Bar South (North America).",
-    "url": "https://www.opentable.com/r/jewel-of-the-south-new-orleans",
-    "lat": 29.9585553,
-    "lng": -90.0694844
-  },
-  {
     "name": "La Petite Grocery",
     "cuisine": "French",
     "neighborhood": "Garden District",
@@ -2988,6 +2978,16 @@
     "url": "https://www.opentable.com/r/la-petite-grocery-new-orleans",
     "lat": 29.9208027,
     "lng": -90.1001089
+  },
+  {
+    "name": "Jewel of the South",
+    "cuisine": "Creole / Cajun / Southern",
+    "neighborhood": "French Quarter",
+    "city": "New Orleans",
+    "description": "Borrowing its name from an influential 1850s-vintage bar in the Central Business District, this pub-like tavern  (with courtyard) occupies an old brick Creole cottage in the French Quarter, where well-known local bartender Chris Hannah serves up cocktails both classic and contemporary. Chris Reis runs the kitchen.Accolades include James Beard, World 50 Best, Art of Hospitality, Best Bar South (North America).",
+    "url": "https://www.opentable.com/r/jewel-of-the-south-new-orleans",
+    "lat": 29.9585553,
+    "lng": -90.0694844
   },
   {
     "name": "Dakar NOLA",
@@ -3050,16 +3050,6 @@
     "lng": -73.9962504
   },
   {
-    "name": "Altro Paradiso",
-    "cuisine": "Italian",
-    "neighborhood": "SoHo",
-    "city": "New York City",
-    "description": "From globally acclaimed chef Ignacio Mattos, Altro Paradiso is an Italian restaurant in the heart of SoHo and an essential New York City dining destination. The restaurant’s menu draws inspiration from several Italian regions, celebrating timeless craftsmanship throughout, while the room’s high ceilings and glimmering brass bar contribute to a lively nightly atmosphere. Since opening in 2016, Altro has garnered many devoted regulars, ranging from neighborhood residents to travelers who treat the restaurant like a second home whenever they’re in town.",
-    "url": "https://www.opentable.com/r/altro-paradiso",
-    "lat": 40.72288,
-    "lng": -73.9987505
-  },
-  {
     "name": "Sunn's",
     "cuisine": "Korean",
     "neighborhood": "Chinatown",
@@ -3068,6 +3058,16 @@
     "url": "https://www.opentable.com/r/sunns-new-york",
     "lat": 40.7164913,
     "lng": -73.9962504
+  },
+  {
+    "name": "Altro Paradiso",
+    "cuisine": "Italian",
+    "neighborhood": "SoHo",
+    "city": "New York City",
+    "description": "From globally acclaimed chef Ignacio Mattos, Altro Paradiso is an Italian restaurant in the heart of SoHo and an essential New York City dining destination. The restaurant’s menu draws inspiration from several Italian regions, celebrating timeless craftsmanship throughout, while the room’s high ceilings and glimmering brass bar contribute to a lively nightly atmosphere. Since opening in 2016, Altro has garnered many devoted regulars, ranging from neighborhood residents to travelers who treat the restaurant like a second home whenever they’re in town.",
+    "url": "https://www.opentable.com/r/altro-paradiso",
+    "lat": 40.72288,
+    "lng": -73.9987505
   },
   {
     "name": "San Sabino",
@@ -3090,6 +3090,56 @@
     "lng": -73.9962504
   },
   {
+    "name": "The Dining Room at Gramercy Tavern",
+    "cuisine": "Contemporary American",
+    "neighborhood": "Gramercy Park",
+    "city": "New York City",
+    "description": "In the Dining Room, a warm and welcoming setting frames a more refined expression of our seasonal menu. At dinner, the menu is centered around a five-course, prix fixe seasonal experience. At lunch, guests may choose between a three-course prix fixe or à la carte.Revered as one of the country’s great American restaurants, Gramercy Tavern has welcomed guests for over three decades with contemporary seasonal cuisine, warm hospitality, and thoughtful service. Rooted in the rhythms of the harvest and shaped by enduring relationships with local farms and the nearby Union Square Greenmarket, Chef Michael Anthony’s ever-evolving menus unfold across two distinct experiences.",
+    "url": "https://www.opentable.com/r/gramercy-tavern-new-york",
+    "lat": 40.7379502,
+    "lng": -73.9859154
+  },
+  {
+    "name": "Kabawa",
+    "cuisine": "Caribbean",
+    "neighborhood": "East Village",
+    "city": "New York City",
+    "description": "Kabawa, a deeply personal restaurant from Chef Paul Carmichael and Momofuku, offers a nuanced and distinct perspective on Caribbean cuisine. Built around a set menu with plenty of choices, it’s a place to take your time, enjoy a meal, and discover something new each time you visit.Kabawa’s menu is a three-course, $150 prix fixe experience, exclusive of beverage, tax, and gratuity.  The restaurant is divided between kitchen counter seating, an immersive experience with direct chef service, or more secluded table seating.Structured to showcase the depth and diversity of Caribbean cuisine, our ingredients are thoughtfully procured, fusing local produce from neighborhoods right here in New York with specialty items sourced directly from the Caribbean. Every touch point — from the custom mosaics to the ingredient sourcing to the instrumental music — is intentional, tapping into Chef Paul’s upbringing in Barbados to reflect the vibrant, welcoming spirit of a Caribbean home.",
+    "url": "https://www.opentable.com/r/kabawa-new-york",
+    "lat": 40.7249557,
+    "lng": -73.9913634
+  },
+  {
+    "name": "The Tavern at Gramercy Tavern",
+    "cuisine": "Market Cuisine",
+    "neighborhood": "Gramercy Park",
+    "city": "New York City",
+    "description": "Revered as one of the country’s great American restaurants, Gramercy Tavern has welcomed guests for over three decades with contemporary seasonal cuisine, warm hospitality, and thoughtful service. Rooted in the rhythms of the harvest and shaped by enduring relationships with local farms and the nearby Union Square Greenmarket, Chef Michael Anthony’s ever-evolving menus unfold across two distinct experiences. The Tavern offers wood-fired, seasonal dishes served à la carte in a lively setting.",
+    "url": "https://www.opentable.com/r/the-tavern-at-gramercy-tavern-new-york",
+    "lat": 40.7379502,
+    "lng": -73.9859154
+  },
+  {
+    "name": "Apotheke Chinatown",
+    "cuisine": "Cocktail Bar",
+    "neighborhood": "Chinatown",
+    "city": "New York City",
+    "description": "Inspired by the history and rise of the apothecary in Europe as well as the artistic influence of absinthe dens in 19th century Paris, Apothéke is the first of its kind. The entire experience from wandering down a hidden street to find the entrance, to tasting the first sip of a specialty cocktail made with exotic herbs and fruits – is a pleasure. At Apothéke, the presentation of a cocktail is just as dramatic as the cocktail itself. The bar is no longer a bar. It’s a stage. A chemistry lab. A theatre. A unique-shaped Austrian crystal glass is carefully selected for each cocktail, and into it, is poured a beautiful, jewel-colored liquid. This is much more than a cocktail bar – this is a cocktail apothecary.",
+    "url": "https://www.opentable.com/r/apotheke-chinatown-new-york",
+    "lat": 40.7164913,
+    "lng": -73.9962504
+  },
+  {
+    "name": "Estela",
+    "cuisine": "Contemporary American",
+    "neighborhood": "NoHo",
+    "city": "New York City",
+    "description": "One of the most celebrated restaurants in the United States, Estela is an intimate downtown bistro from chef Ignacio Mattos that can be experienced in many ways, whether it’s a thrilling dinner in the dining room, a leisurely weekend brunch with friends, or a late-night drink at the bustling bar. Since opening in 2013, the restaurant has served several signature dishes that are now considered New York City classics, while always offering guests something new to try. Estela holds one Michelin star, among many other major accolades.",
+    "url": "https://www.opentable.com/r/estela",
+    "lat": 40.7246217,
+    "lng": -73.9947736
+  },
+  {
     "name": "Muku",
     "cuisine": "Japanese",
     "neighborhood": "TriBeCa",
@@ -3110,54 +3160,34 @@
     "lng": -74.0093063
   },
   {
-    "name": "Kabawa",
-    "cuisine": "Caribbean",
-    "neighborhood": "East Village",
+    "name": "Fairfax",
+    "cuisine": "American",
+    "neighborhood": "Greenwich Village",
     "city": "New York City",
-    "description": "Kabawa, a deeply personal restaurant from Chef Paul Carmichael and Momofuku, offers a nuanced and distinct perspective on Caribbean cuisine. Built around a set menu with plenty of choices, it’s a place to take your time, enjoy a meal, and discover something new each time you visit.Kabawa’s menu is a three-course, $150 prix fixe experience, exclusive of beverage, tax, and gratuity.  The restaurant is divided between kitchen counter seating, an immersive experience with direct chef service, or more secluded table seating.Structured to showcase the depth and diversity of Caribbean cuisine, our ingredients are thoughtfully procured, fusing local produce from neighborhoods right here in New York with specialty items sourced directly from the Caribbean. Every touch point — from the custom mosaics to the ingredient sourcing to the instrumental music — is intentional, tapping into Chef Paul’s upbringing in Barbados to reflect the vibrant, welcoming spirit of a Caribbean home.",
-    "url": "https://www.opentable.com/r/kabawa-new-york",
-    "lat": 40.7249557,
-    "lng": -73.9913634
+    "description": "Birds, Burgers and Booze. \"We've Got it All\"Fairfax is an all-day neighborhood restaurant. Come through and hang!",
+    "url": "https://www.opentable.com/r/fairfax-new-york",
+    "lat": 40.7335844,
+    "lng": -74.0028172
   },
   {
-    "name": "Apotheke Chinatown",
-    "cuisine": "Cocktail Bar",
-    "neighborhood": "Chinatown",
+    "name": "Joseph Leonard",
+    "cuisine": "American",
+    "neighborhood": "West Village",
     "city": "New York City",
-    "description": "Inspired by the history and rise of the apothecary in Europe as well as the artistic influence of absinthe dens in 19th century Paris, Apothéke is the first of its kind. The entire experience from wandering down a hidden street to find the entrance, to tasting the first sip of a specialty cocktail made with exotic herbs and fruits – is a pleasure. At Apothéke, the presentation of a cocktail is just as dramatic as the cocktail itself. The bar is no longer a bar. It’s a stage. A chemistry lab. A theatre. A unique-shaped Austrian crystal glass is carefully selected for each cocktail, and into it, is poured a beautiful, jewel-colored liquid. This is much more than a cocktail bar – this is a cocktail apothecary.",
-    "url": "https://www.opentable.com/r/apotheke-chinatown-new-york",
-    "lat": 40.7164913,
-    "lng": -73.9962504
+    "description": "In its bright and airy modern bistro, Joseph Leonard serves modern American fare with a rustic twist. Appetizers include a charcuterie board with meats and cheeses, caramelized cauliflower with mustard vinaigrette and grilled asparagus with shrimp. Popular entr&eacute;e items, such as the roasted chicken with English peas, steamed mussels topped with bacon in a white wine sauce and hen of the woods mushrooms with potato gnocchi, speak to the variety and high-quality ingredients utilized at Joseph Leonard. In addition to typical items like strawberry shortcake and chocolate mousse cake, a gourmet selection of cheeses are on the dessert menu.\n\nCraft beer and specialty cocktails add to the contemporary feel of Joseph Leonard. Try the gentleman caller, with bourbon, peach tea, lemon and honey for a cool and refreshing addition to your meal.",
+    "url": "https://www.opentable.com/r/joseph-leonard-new-york",
+    "lat": 40.7335787,
+    "lng": -74.0016703
   },
   {
-    "name": "The Tavern at Gramercy Tavern",
-    "cuisine": "Market Cuisine",
-    "neighborhood": "Gramercy Park",
+    "name": "Graciela",
+    "cuisine": "Argentinean",
+    "neighborhood": "West Village",
     "city": "New York City",
-    "description": "Revered as one of the country’s great American restaurants, Gramercy Tavern has welcomed guests for over three decades with contemporary seasonal cuisine, warm hospitality, and thoughtful service. Rooted in the rhythms of the harvest and shaped by enduring relationships with local farms and the nearby Union Square Greenmarket, Chef Michael Anthony’s ever-evolving menus unfold across two distinct experiences. The Tavern offers wood-fired, seasonal dishes served à la carte in a lively setting.",
-    "url": "https://www.opentable.com/r/the-tavern-at-gramercy-tavern-new-york",
-    "lat": 40.7379502,
-    "lng": -73.9859154
-  },
-  {
-    "name": "The Dining Room at Gramercy Tavern",
-    "cuisine": "Contemporary American",
-    "neighborhood": "Gramercy Park",
-    "city": "New York City",
-    "description": "In the Dining Room, a warm and welcoming setting frames a more refined expression of our seasonal menu. At dinner, the menu is centered around a five-course, prix fixe seasonal experience. At lunch, guests may choose between a three-course prix fixe or à la carte.Revered as one of the country’s great American restaurants, Gramercy Tavern has welcomed guests for over three decades with contemporary seasonal cuisine, warm hospitality, and thoughtful service. Rooted in the rhythms of the harvest and shaped by enduring relationships with local farms and the nearby Union Square Greenmarket, Chef Michael Anthony’s ever-evolving menus unfold across two distinct experiences.",
-    "url": "https://www.opentable.com/r/gramercy-tavern-new-york",
-    "lat": 40.7379502,
-    "lng": -73.9859154
-  },
-  {
-    "name": "Estela",
-    "cuisine": "Contemporary American",
-    "neighborhood": "NoHo",
-    "city": "New York City",
-    "description": "One of the most celebrated restaurants in the United States, Estela is an intimate downtown bistro from chef Ignacio Mattos that can be experienced in many ways, whether it’s a thrilling dinner in the dining room, a leisurely weekend brunch with friends, or a late-night drink at the bustling bar. Since opening in 2013, the restaurant has served several signature dishes that are now considered New York City classics, while always offering guests something new to try. Estela holds one Michelin star, among many other major accolades.",
-    "url": "https://www.opentable.com/r/estela",
-    "lat": 40.7246217,
-    "lng": -73.9947736
+    "description": "Graciela celebrates the Argentine tradition of live-fire cooking with a menu that reflects the country’s deep connection to the land and the culinary influences of Spanish and Italian immigrants. The menu centers on refined Argentine dishes including a New York Strip Milanesa and classic empanadas, seasonal vegetables and thoughtfully sourced meats cooked over open flame, as well as housemade charcuterie and gelato.",
+    "url": "https://www.opentable.com/r/graciela-new-york",
+    "lat": 40.7370687,
+    "lng": -74.0015669
   },
   {
     "name": "Parcelle Chinatown",
@@ -3180,17 +3210,7 @@
     "lng": -73.9878579
   },
   {
-    "name": "Joseph Leonard",
-    "cuisine": "American",
-    "neighborhood": "West Village",
-    "city": "New York City",
-    "description": "In its bright and airy modern bistro, Joseph Leonard serves modern American fare with a rustic twist. Appetizers include a charcuterie board with meats and cheeses, caramelized cauliflower with mustard vinaigrette and grilled asparagus with shrimp. Popular entr&eacute;e items, such as the roasted chicken with English peas, steamed mussels topped with bacon in a white wine sauce and hen of the woods mushrooms with potato gnocchi, speak to the variety and high-quality ingredients utilized at Joseph Leonard. In addition to typical items like strawberry shortcake and chocolate mousse cake, a gourmet selection of cheeses are on the dessert menu.\n\nCraft beer and specialty cocktails add to the contemporary feel of Joseph Leonard. Try the gentleman caller, with bourbon, peach tea, lemon and honey for a cool and refreshing addition to your meal.",
-    "url": "https://www.opentable.com/r/joseph-leonard-new-york",
-    "lat": 40.7335787,
-    "lng": -74.0016703
-  },
-  {
-    "name": "Ci Siamo",
+    "name": "Ci Siamo - New York",
     "cuisine": "Italian",
     "neighborhood": "Manhattan West",
     "city": "New York City",
@@ -3200,24 +3220,14 @@
     "lng": -73.9986629
   },
   {
-    "name": "Fairfax",
-    "cuisine": "American",
-    "neighborhood": "Greenwich Village",
+    "name": "Tolo",
+    "cuisine": "Chinese",
+    "neighborhood": "Lower East Side",
     "city": "New York City",
-    "description": "Birds, Burgers and Booze. \"We've Got it All\"Fairfax is an all-day neighborhood restaurant. Come through and hang!",
-    "url": "https://www.opentable.com/r/fairfax-new-york",
-    "lat": 40.7335844,
-    "lng": -74.0028172
-  },
-  {
-    "name": "Graciela",
-    "cuisine": "Argentinean",
-    "neighborhood": "West Village",
-    "city": "New York City",
-    "description": "Graciela celebrates the Argentine tradition of live-fire cooking with a menu that reflects the country’s deep connection to the land and the culinary influences of Spanish and Italian immigrants. The menu centers on refined Argentine dishes including a New York Strip Milanesa and classic empanadas, seasonal vegetables and thoughtfully sourced meats cooked over open flame, as well as housemade charcuterie and gelato.",
-    "url": "https://www.opentable.com/r/graciela-new-york",
-    "lat": 40.7370687,
-    "lng": -74.0015669
+    "description": "Tolo is a restaurant by Ron Yan, a Chinese chef that has spent the past decade working in NYC’s culinary scene. Tolo’s menu features a range of dishes from raw seafood to rice and noodles to sweet & sour crispy fish amidst vintage furniture and the backdrop of the open kitchen. Since then, it has earned recognition from Esquire’s Best New Restaurants in America, The Infatuation’s Best New Restaurants in NYC, and the Michelin Guide.The wide-ranging wine list with over 300 selections is curated by Parcelle. It spotlights natural producers as well as a deep bench of traditional collectibles. The contact phone number is TEXT ONLY. All large parties of 7 - 16 people are subject to the prix-fixe menu.",
+    "url": "https://www.opentable.com/r/tolo-new-york",
+    "lat": 40.7159357,
+    "lng": -73.9868057
   },
   {
     "name": "Casa Mono",
@@ -3238,16 +3248,6 @@
     "url": "https://www.opentable.com/r/jeffreys-grocery-new-york",
     "lat": 40.7339144,
     "lng": -74.0013412
-  },
-  {
-    "name": "Tolo",
-    "cuisine": "Chinese",
-    "neighborhood": "Lower East Side",
-    "city": "New York City",
-    "description": "Tolo is a restaurant by Ron Yan, a Chinese chef that has spent the past decade working in NYC’s culinary scene. Tolo’s menu features a range of dishes from raw seafood to rice and noodles to sweet & sour crispy fish amidst vintage furniture and the backdrop of the open kitchen. Since then, it has earned recognition from Esquire’s Best New Restaurants in America, The Infatuation’s Best New Restaurants in NYC, and the Michelin Guide.The wide-ranging wine list with over 300 selections is curated by Parcelle. It spotlights natural producers as well as a deep bench of traditional collectibles. The contact phone number is TEXT ONLY. All large parties of 7 - 16 people are subject to the prix-fixe menu.",
-    "url": "https://www.opentable.com/r/tolo-new-york",
-    "lat": 40.7159357,
-    "lng": -73.9868057
   },
   {
     "name": "Don Angie",
@@ -3300,14 +3300,14 @@
     "lng": -73.9868057
   },
   {
-    "name": "Sailor",
-    "cuisine": "Bistro",
-    "neighborhood": "Fort Greene",
+    "name": "Mitsuru",
+    "cuisine": "Japanese",
+    "neighborhood": "Greenwich Village",
     "city": "New York City",
-    "description": "Sailor is a neighborhood bistro celebrating Chef April Bloomfield’s menu of elevated takes on familiar dishes. At the heart of the restaurants is it's deep wine list, which ranges from easy drinkers through classics and more esoteric selections. Tying it all together is the thoughtful service that Happy Cooking Hospitality has become known for.",
-    "url": "https://www.opentable.com/r/sailor-brooklyn",
-    "lat": 40.6893919,
-    "lng": -73.9703166
+    "description": "Mitsuru is a neighborhood Japanese restaurant in the West Village. We offer a range of Japanese fare focused on sushi, hand rolls and heartier entrees alongside a big wine list of 500+ bottles. An omakase can be enjoyed at the 8-seat counter, where chef-owner Mitsuru Tamura presides nightly.",
+    "url": "https://www.opentable.com/r/mitsuru-new-york",
+    "lat": 40.7335844,
+    "lng": -74.0028172
   },
   {
     "name": "Bad Roman - New York",
@@ -3320,6 +3320,16 @@
     "lng": -73.9754163
   },
   {
+    "name": "Sailor",
+    "cuisine": "Bistro",
+    "neighborhood": "Fort Greene",
+    "city": "New York City",
+    "description": "Sailor is a neighborhood bistro celebrating Chef April Bloomfield’s menu of elevated takes on familiar dishes. At the heart of the restaurants is it's deep wine list, which ranges from easy drinkers through classics and more esoteric selections. Tying it all together is the thoughtful service that Happy Cooking Hospitality has become known for.",
+    "url": "https://www.opentable.com/r/sailor-brooklyn",
+    "lat": 40.6893919,
+    "lng": -73.9703166
+  },
+  {
     "name": "Quality Meats",
     "cuisine": "American",
     "neighborhood": "Midtown West",
@@ -3328,16 +3338,6 @@
     "url": "https://www.opentable.com/r/quality-meats-new-york",
     "lat": 40.7649266,
     "lng": -73.9762437
-  },
-  {
-    "name": "Mitsuru",
-    "cuisine": "Japanese",
-    "neighborhood": "Greenwich Village",
-    "city": "New York City",
-    "description": "Mitsuru is a neighborhood Japanese restaurant in the West Village. We offer a range of Japanese fare focused on sushi, hand rolls and heartier entrees alongside a big wine list of 500+ bottles. An omakase can be enjoyed at the 8-seat counter, where chef-owner Mitsuru Tamura presides nightly.",
-    "url": "https://www.opentable.com/r/mitsuru-new-york",
-    "lat": 40.7335844,
-    "lng": -74.0028172
   },
   {
     "name": "Momofuku Noodle Bar - East Village",
@@ -3350,16 +3350,6 @@
     "lng": -73.9843786
   },
   {
-    "name": "bōm",
-    "cuisine": "Korean",
-    "neighborhood": "Flatiron District",
-    "city": "New York City",
-    "description": "For December 24, 25, 31, we will be offering our 10 course tasting menu with A5 wagyu supplement included at $350/guestbōm is not just a restaurant, it's an immersive experience. Nestled in the heart of New York City, bōm takes you on a culinary journey through the senses, blending the art of Korean cuisine with the intimacy of a chef's counter. Imagine yourself seated at a custom-built grill, watching as master chefs prepare a modern interpretation of Korean tradition tasting menu right before your eyes; highlighting the freshest seasonal ingredients and showcasing the chefs' artistry. The experience begins with delicate bites and appetizers, teasing your palate with the nuanced flavors of seafood and vegetables. As the meal progresses, you'll be treated to a variety of high-quality meats, expertly grilled to perfection. The intimate setting allows you to connect with the chefs and fellow diners, creating a truly unique and unforgettable dining experience.",
-    "url": "https://www.opentable.com/r/bom-new-york",
-    "lat": 40.7410722,
-    "lng": -73.9896534
-  },
-  {
     "name": "Bar Kabawa",
     "cuisine": "Caribbean",
     "neighborhood": "East Village",
@@ -3368,26 +3358,6 @@
     "url": "https://www.opentable.com/r/bar-kabawa-new-york",
     "lat": 40.7292688,
     "lng": -73.9873613
-  },
-  {
-    "name": "Quality Italian - New York",
-    "cuisine": "Italian",
-    "neighborhood": "Midtown West",
-    "city": "New York City",
-    "description": "Quality Italian is New York's best steakhouse. Our renowned steak and delicious Italian food make us a popular destination for folks seeking a great meal.  Whether you are looking for a wonderful lunch or an inviting brunch, we provide an outstanding dining experience. Visit us today to experience the best steak and Italian food in New York for yourself. Located in Midtown Manhattan near Central Park, MOMA, Carnegie Hall, Rockefeller Center, Radio City Music Hall, and Times Square, Quality Italian is the best restaurant in Midtown Manhattan and NYC.",
-    "url": "https://www.opentable.com/r/quality-italian-new-york",
-    "lat": 40.7645688,
-    "lng": -73.976773
-  },
-  {
-    "name": "Zou Zou's",
-    "cuisine": "Mediterranean",
-    "neighborhood": "Hell's Kitchen",
-    "city": "New York City",
-    "description": "Zou Zou’s is a lively and modern Eastern Mediterranean restaurant. The menu is inspired by and celebrating the cuisine and flavors of the Eastern Mediterranean region, bringing in influences from Lebanon, Israel, Turkey, Egypt, Syria, and Jordan, among others.  Zou Zou’s is located within the Manhattan West Plaza, on the ground level of Pendry Manhattan West. If arriving at 33rd Street (between 9th & 10th), follow the walkway to the plaza, turn left, and find the Zou Zou’s entrance on your left.If arriving at the Ninth Avenue entrance (at 32nd Street), walk through the plaza towards Whole Foods – Zou Zou’s will be on the right side of the plaza just past the NHL Experience Store.",
-    "url": "https://www.opentable.com/r/zou-zous-new-york",
-    "lat": 40.7644228,
-    "lng": -73.9923918
   },
   {
     "name": "Razza - Jersey City",
@@ -3400,6 +3370,26 @@
     "lng": -74.0369162
   },
   {
+    "name": "Zou Zou's",
+    "cuisine": "Mediterranean",
+    "neighborhood": "Hell's Kitchen",
+    "city": "New York City",
+    "description": "Zou Zou’s is a lively and modern Eastern Mediterranean restaurant. The menu is inspired by and celebrating the cuisine and flavors of the Eastern Mediterranean region, bringing in influences from Lebanon, Israel, Turkey, Egypt, Syria, and Jordan, among others.  Zou Zou’s is located within the Manhattan West Plaza, on the ground level of Pendry Manhattan West. If arriving at 33rd Street (between 9th & 10th), follow the walkway to the plaza, turn left, and find the Zou Zou’s entrance on your left.If arriving at the Ninth Avenue entrance (at 32nd Street), walk through the plaza towards Whole Foods – Zou Zou’s will be on the right side of the plaza just past the NHL Experience Store.",
+    "url": "https://www.opentable.com/r/zou-zous-new-york",
+    "lat": 40.7644228,
+    "lng": -73.9923918
+  },
+  {
+    "name": "bōm",
+    "cuisine": "Korean",
+    "neighborhood": "Flatiron District",
+    "city": "New York City",
+    "description": "For December 24, 25, 31, we will be offering our 10 course tasting menu with A5 wagyu supplement included at $350/guestbōm is not just a restaurant, it's an immersive experience. Nestled in the heart of New York City, bōm takes you on a culinary journey through the senses, blending the art of Korean cuisine with the intimacy of a chef's counter. Imagine yourself seated at a custom-built grill, watching as master chefs prepare a modern interpretation of Korean tradition tasting menu right before your eyes; highlighting the freshest seasonal ingredients and showcasing the chefs' artistry. The experience begins with delicate bites and appetizers, teasing your palate with the nuanced flavors of seafood and vegetables. As the meal progresses, you'll be treated to a variety of high-quality meats, expertly grilled to perfection. The intimate setting allows you to connect with the chefs and fellow diners, creating a truly unique and unforgettable dining experience.",
+    "url": "https://www.opentable.com/r/bom-new-york",
+    "lat": 40.7410722,
+    "lng": -73.9896534
+  },
+  {
     "name": "Limusina",
     "cuisine": "Mexican",
     "neighborhood": "Hudson Yards",
@@ -3410,14 +3400,14 @@
     "lng": -74.0005322
   },
   {
-    "name": "Maddy Rose at Liberty House",
-    "cuisine": "Contemporary American",
-    "neighborhood": "Jersey City",
+    "name": "Calabash",
+    "cuisine": "Caribbean",
+    "neighborhood": "West Village",
     "city": "New York City",
-    "description": "Where bold flavors meet unbeatable waterfront city views. Whether you’re diving into our perfectly seared steaks, ultra-fresh seafood, or signature craft cocktails, every bite (and sip) is a vibe. We offer a menu that speaks to every palate.You may remember us as Liberty House, and rest assured, we are still the same mouthwatering food and cocktails, unmatched level of hospitality, and unbeatable skyline waterfront views, we just decided to rename the restaurant after our daughter, Maddy Rose.Located on the Jersey City waterfront, Maddy Rose Restaurant offers a dining experience like no other. With panoramic views of the New York City skyline, indulge in expertly prepared steaks, fresh seafood, and elevated yet approachable cuisine that brings bold flavors to every plate. Whether you're joining us for a romantic dinner, a lively night out, or cocktails by the water, our restaurant is designed to impress.",
-    "url": "https://www.opentable.com/r/maddy-rose-at-liberty-house-jersey-city",
-    "lat": 40.7162876,
-    "lng": -74.0369162
+    "description": "Tucked into Christopher Street in the West Village, blocks from the Stonewall National Monument and Hudson River waterfront, Calabash is an Afro-Caribbean bakery and brasserie, tracing a story of migration from West Africa through the Caribbean and into the Americas. Chef and Owner Camari Mick, a James Beard Award nominee, leads the kitchen alongside Chef de Cuisine Tajeh Porter, and together they're behind dishes like the Suya Steak Frita, built on bold, smoky spice and rich, satisfying flavor. Mornings bring the bakery case, with coconut canelés, malta vita sticky buns, and beef patty croissants.The thirty-four seat dining room is warm and intimate, wrapped in gold and copper tones, with walls lined by the work of Black and brown women artists, brought together by Gallery Director Cierra Britton. Calabash serves no alcohol; instead, we pour house fermented, non-alcoholic adaptogenic mocktails. Open for daytime service Thursday through Sunday, with dinner Friday and Saturday nights.",
+    "url": "https://www.opentable.com/r/calabash-new-york",
+    "lat": 40.7341857,
+    "lng": -74.00558
   },
   {
     "name": "Quality Bistro",
@@ -3430,14 +3420,24 @@
     "lng": -74.0067406
   },
   {
-    "name": "Calabash",
-    "cuisine": "Caribbean",
-    "neighborhood": "West Village",
+    "name": "Quality Italian - New York",
+    "cuisine": "Italian",
+    "neighborhood": "Midtown West",
     "city": "New York City",
-    "description": "Tucked into Christopher Street in the West Village, blocks from the Stonewall National Monument and Hudson River waterfront, Calabash is an Afro-Caribbean bakery and brasserie, tracing a story of migration from West Africa through the Caribbean and into the Americas. Chef and Owner Camari Mick, a James Beard Award nominee, leads the kitchen alongside Chef de Cuisine Tajeh Porter, and together they're behind dishes like the Suya Steak Frita, built on bold, smoky spice and rich, satisfying flavor. Mornings bring the bakery case, with coconut canelés, malta vita sticky buns, and beef patty croissants.The thirty-four seat dining room is warm and intimate, wrapped in gold and copper tones, with walls lined by the work of Black and brown women artists, brought together by Gallery Director Cierra Britton. Calabash serves no alcohol; instead, we pour house fermented, non-alcoholic adaptogenic mocktails. Open for daytime service Thursday through Sunday, with dinner Friday and Saturday nights.",
-    "url": "https://www.opentable.com/r/calabash-new-york",
-    "lat": 40.7341857,
-    "lng": -74.00558
+    "description": "Quality Italian is New York's best steakhouse. Our renowned steak and delicious Italian food make us a popular destination for folks seeking a great meal.  Whether you are looking for a wonderful lunch or an inviting brunch, we provide an outstanding dining experience. Visit us today to experience the best steak and Italian food in New York for yourself. Located in Midtown Manhattan near Central Park, MOMA, Carnegie Hall, Rockefeller Center, Radio City Music Hall, and Times Square, Quality Italian is the best restaurant in Midtown Manhattan and NYC.",
+    "url": "https://www.opentable.com/r/quality-italian-new-york",
+    "lat": 40.7645688,
+    "lng": -73.976773
+  },
+  {
+    "name": "Maddy Rose at Liberty House",
+    "cuisine": "Contemporary American",
+    "neighborhood": "Jersey City",
+    "city": "New York City",
+    "description": "Where bold flavors meet unbeatable waterfront city views. Whether you’re diving into our perfectly seared steaks, ultra-fresh seafood, or signature craft cocktails, every bite (and sip) is a vibe. We offer a menu that speaks to every palate.You may remember us as Liberty House, and rest assured, we are still the same mouthwatering food and cocktails, unmatched level of hospitality, and unbeatable skyline waterfront views, we just decided to rename the restaurant after our daughter, Maddy Rose.Located on the Jersey City waterfront, Maddy Rose Restaurant offers a dining experience like no other. With panoramic views of the New York City skyline, indulge in expertly prepared steaks, fresh seafood, and elevated yet approachable cuisine that brings bold flavors to every plate. Whether you're joining us for a romantic dinner, a lively night out, or cocktails by the water, our restaurant is designed to impress.",
+    "url": "https://www.opentable.com/r/maddy-rose-at-liberty-house-jersey-city",
+    "lat": 40.7162876,
+    "lng": -74.0369162
   },
   {
     "name": "Restaurant Le B",
@@ -3460,16 +3460,6 @@
     "lng": -73.9770877
   },
   {
-    "name": "Bar Miller",
-    "cuisine": "Sushi",
-    "neighborhood": "East Village",
-    "city": "New York City",
-    "description": "Nestled in an intimate space in the East Village, Bar Miller is the showcase omakase restaurant from the sushi concept Rosella. Just a few blocks away, our 8-seat sushi bar is seated twice nightly for a tasting menu that features local, sustainably-sourced ingredients.Domestic beer, wine, and cider shape a drink program that stays true to our approach to the menu, while the sake list highlights Brooklyn-based breweries and less conventional styles from Japan.Bar Miller happily accommodates solo diners. Please email info@barmiller with your reservation request and we will follow up!",
-    "url": "https://www.opentable.com/r/bar-miller-new-york",
-    "lat": 40.7292688,
-    "lng": -73.9873613
-  },
-  {
     "name": "ASKA",
     "cuisine": "Nordic",
     "neighborhood": "Williamsburg",
@@ -3478,6 +3468,16 @@
     "url": "https://www.opentable.com/r/aska-brooklyn",
     "lat": 40.714622,
     "lng": -73.95345
+  },
+  {
+    "name": "Momofuku Noodle Bar - Uptown",
+    "cuisine": "Asian",
+    "neighborhood": "Midtown",
+    "city": "New York City",
+    "description": "At this second location, David Chang rethinks his iconic noodle shop. The Columbus Circle Noodle Bar serves a constantly changing roster of noodles, steamed breads made in-house, soft serve, and daily dishes, in a sleek wood-accented space. Bar-wise, there’s a full selection of beer, wine, sake, and cocktails, with a focus on highballs. Stop by for a quick bite at the kitchen counter, or book the private dining room for a celebratory event.Noodle Bar Uptown accepts reservations 30 days in advance starting at 10 am. Although making a reservation is recommended, walk-ins are welcome and can be accommodated at the bar or at tables if space permits.For parties larger than 9 guests, please visit the Private Events page on our website.",
+    "url": "https://www.opentable.com/r/momofuku-noodle-bar-new-york",
+    "lat": 40.7551169,
+    "lng": -73.98478
   },
   {
     "name": "The Bar Room at The Modern",
@@ -3490,14 +3490,14 @@
     "lng": -73.9724708
   },
   {
-    "name": "Momofuku Noodle Bar - Uptown",
-    "cuisine": "Asian",
-    "neighborhood": "Midtown",
+    "name": "Bar Miller",
+    "cuisine": "Sushi",
+    "neighborhood": "East Village",
     "city": "New York City",
-    "description": "At this second location, David Chang rethinks his iconic noodle shop. The Columbus Circle Noodle Bar serves a constantly changing roster of noodles, steamed breads made in-house, soft serve, and daily dishes, in a sleek wood-accented space. Bar-wise, there’s a full selection of beer, wine, sake, and cocktails, with a focus on highballs. Stop by for a quick bite at the kitchen counter, or book the private dining room for a celebratory event.Noodle Bar Uptown accepts reservations 30 days in advance starting at 10 am. Although making a reservation is recommended, walk-ins are welcome and can be accommodated at the bar or at tables if space permits.For parties larger than 9 guests, please visit the Private Events page on our website.",
-    "url": "https://www.opentable.com/r/momofuku-noodle-bar-new-york",
-    "lat": 40.7551169,
-    "lng": -73.98478
+    "description": "Nestled in an intimate space in the East Village, Bar Miller is the showcase omakase restaurant from the sushi concept Rosella. Just a few blocks away, our 8-seat sushi bar is seated twice nightly for a tasting menu that features local, sustainably-sourced ingredients.Domestic beer, wine, and cider shape a drink program that stays true to our approach to the menu, while the sake list highlights Brooklyn-based breweries and less conventional styles from Japan.Bar Miller happily accommodates solo diners. Please email info@barmiller with your reservation request and we will follow up!",
+    "url": "https://www.opentable.com/r/bar-miller-new-york",
+    "lat": 40.7292688,
+    "lng": -73.9873613
   },
   {
     "name": "Twin Tails",
@@ -3580,16 +3580,6 @@
     "lng": -73.9654889
   },
   {
-    "name": "The Ravenous Pig",
-    "cuisine": "Gastro Pub",
-    "neighborhood": "Winter Park",
-    "city": "Orlando",
-    "description": "The Ravenous Pig is a stylish, modern American gastropub in Winter Park, Florida, opened in 2007 by Chefs James and Julie Petrakis. It is famous for its sustainable, locally sourced and Southern-inspired fare, on-site craft brewery and outdoor Beer Garden. The Ravenous Pig is recognized by James Beard, Michelin Bib Gourmand, New York Times and Condé Nast among many others.",
-    "url": "https://www.opentable.com/r/the-ravenous-pig-winter-park",
-    "lat": 28.5837485,
-    "lng": -81.3201034
-  },
-  {
     "name": "AVA MediterrAegean Winter Park",
     "cuisine": "Mediterranean",
     "neighborhood": "Winter Park",
@@ -3598,6 +3588,16 @@
     "url": "https://www.opentable.com/r/ava-winter-park",
     "lat": 28.5805331,
     "lng": -81.3125711
+  },
+  {
+    "name": "The Ravenous Pig",
+    "cuisine": "Gastro Pub",
+    "neighborhood": "Winter Park",
+    "city": "Orlando",
+    "description": "The Ravenous Pig is a stylish, modern American gastropub in Winter Park, Florida, opened in 2007 by Chefs James and Julie Petrakis. It is famous for its sustainable, locally sourced and Southern-inspired fare, on-site craft brewery and outdoor Beer Garden. The Ravenous Pig is recognized by James Beard, Michelin Bib Gourmand, New York Times and Condé Nast among many others.",
+    "url": "https://www.opentable.com/r/the-ravenous-pig-winter-park",
+    "lat": 28.5837485,
+    "lng": -81.3201034
   },
   {
     "name": "June",
@@ -3630,16 +3630,6 @@
     "lng": -75.1636043
   },
   {
-    "name": "My Loup",
-    "cuisine": "French",
-    "neighborhood": "Center City",
-    "city": "Philadelphia",
-    "description": "Located just off Rittenhouse Square, My Loup’s menu is French Canadian with a lighter touch. Guests can fashion a meal from a selection of smaller dishes and a drink at the bar or commit to a giant plateau fruits de mer and anything else the kitchen decides to send out as part of their “Let Us Cook For You” menu — potentially a half chicken with matzah balls or a halibut tail with turnips, smoked butter, and clams. Executive Chef Alex Kemp works with what suppliers have fresh, with change viewed as a catalyst that propels the menu forward and fosters a dynamic energy that encourages experimentation.",
-    "url": "https://www.opentable.com/r/my-loup-philadelphia",
-    "lat": 39.952392,
-    "lng": -75.1636043
-  },
-  {
     "name": "Pine Street Grill",
     "cuisine": "American",
     "neighborhood": "Center City",
@@ -3660,11 +3650,21 @@
     "lng": -75.1760386
   },
   {
+    "name": "My Loup",
+    "cuisine": "French",
+    "neighborhood": "Center City",
+    "city": "Philadelphia",
+    "description": "Located just off Rittenhouse Square, My Loup’s menu is French Canadian with a lighter touch. Guests can fashion a meal from a selection of smaller dishes and a drink at the bar or commit to a giant plateau fruits de mer and anything else the kitchen decides to send out as part of their “Let Us Cook For You” menu — potentially a half chicken with matzah balls or a halibut tail with turnips, smoked butter, and clams. Executive Chef Alex Kemp works with what suppliers have fresh, with change viewed as a catalyst that propels the menu forward and fosters a dynamic energy that encourages experimentation.",
+    "url": "https://www.opentable.com/r/my-loup-philadelphia",
+    "lat": 39.952392,
+    "lng": -75.1636043
+  },
+  {
     "name": "Her Place Supper Club",
     "cuisine": "American",
     "neighborhood": "Center City",
     "city": "Philadelphia",
-    "description": "December reservations available Sunday, 11/15 @ 6pm ET. We are fully committed for November reservations. Please add your name to Notify Me for any openings.Her Place is kind of like a restaurant but kind of like a dinner party. The menu changes triweekly, sometimes daily, sometimes a la minute. Imagine showing up to your mom's friend's house for dinner and just eating whatever she makes -- it's a little like that. The food leans French and Italian with some Jewish touches swirled in. We offer two seatings of 26 guests Monday - Friday, at 6pm and 8:30pm. Our maximum reservation is for 6 guests. We have wine and cocktails!!",
+    "description": "January reservations available Sunday, 12/20 @ 6pm ET. We are fully committed for December reservations. Please add your name to Notify Me for any openings.Her Place is kind of like a restaurant but kind of like a dinner party. The menu changes triweekly, sometimes daily, sometimes a la minute. Imagine showing up to your mom's friend's house for dinner and just eating whatever she makes -- it's a little like that. The food leans French and Italian with some Jewish touches swirled in. We offer two seatings of 26 guests Monday - Friday, at 6pm and 8:30pm. Our maximum reservation is for 6 guests. We have wine and cocktails!!",
     "url": "https://www.opentable.com/r/her-place-supper-club-philadelphia",
     "lat": 39.952392,
     "lng": -75.1636043
@@ -3950,6 +3950,16 @@
     "lng": -122.5485916
   },
   {
+    "name": "Shalom Y'all",
+    "cuisine": "Mediterranean",
+    "neighborhood": "Southeast Portland",
+    "city": "Portland",
+    "description": "Shalom Y'all is an exploration and celebration of the Levant. We combines flavors and dishes from the Eastern Mediterranean, North Africa, and the Middle East with the produce and proteins of the Pacific Northwest to produce a phenomenal menu. Some standout items include the grilled lamb chops in Greek vinaigrette, the Baharat spiced chicken kebab served over mejadara, and our silky hummus served with fresh baked pita.Shalom Y'all is located in the heart of Eastside Portland, Oregon and boasts a charming, industrial atmosphere featuring exposed cement walls flanked by warm wooden accents. You'll experience innovative yet approachable cuisine, an inspired menu of cocktails and beverages, all in a lively atmosphere.We are currently reserving seating in our Dining Room, our Bar (21+), and our Chef's Counter.",
+    "url": "https://www.opentable.com/r/shalom-yall-portland",
+    "lat": 45.5152289,
+    "lng": -122.6645578
+  },
+  {
     "name": "Lilia Comedor",
     "cuisine": "Farm-to-table",
     "neighborhood": "Southwest Portland",
@@ -3970,14 +3980,14 @@
     "lng": -122.6814203
   },
   {
-    "name": "Shalom Y'all",
-    "cuisine": "Mediterranean",
+    "name": "Le Pigeon",
+    "cuisine": "Contemporary American",
     "neighborhood": "Southeast Portland",
     "city": "Portland",
-    "description": "Shalom Y'all is an exploration and celebration of the Levant. We combines flavors and dishes from the Eastern Mediterranean, North Africa, and the Middle East with the produce and proteins of the Pacific Northwest to produce a phenomenal menu. Some standout items include the grilled lamb chops in Greek vinaigrette, the Baharat spiced chicken kebab served over mejadara, and our silky hummus served with fresh baked pita.Shalom Y'all is located in the heart of Eastside Portland, Oregon and boasts a charming, industrial atmosphere featuring exposed cement walls flanked by warm wooden accents. You'll experience innovative yet approachable cuisine, an inspired menu of cocktails and beverages, all in a lively atmosphere.We are currently reserving seating in our Dining Room, our Bar (21+), and our Chef's Counter.",
-    "url": "https://www.opentable.com/r/shalom-yall-portland",
-    "lat": 45.5152289,
-    "lng": -122.6645578
+    "description": "Le Pigeon serves adventurous French-inspired food, along with a varied selection of wines in an intimate dining room on Portland’s East Burnside Street.",
+    "url": "https://www.opentable.com/r/le-pigeon-portland",
+    "lat": 45.5037749,
+    "lng": -122.5485916
   },
   {
     "name": "Canard - Burnside",
@@ -3988,16 +3998,6 @@
     "url": "https://www.opentable.com/r/canard-burnside-portland",
     "lat": 45.5261935,
     "lng": -122.5903323
-  },
-  {
-    "name": "Le Pigeon",
-    "cuisine": "Contemporary American",
-    "neighborhood": "Southeast Portland",
-    "city": "Portland",
-    "description": "Le Pigeon serves adventurous French-inspired food, along with a varied selection of wines in an intimate dining room on Portland’s East Burnside Street.",
-    "url": "https://www.opentable.com/r/le-pigeon-portland",
-    "lat": 45.5037749,
-    "lng": -122.5485916
   },
   {
     "name": "Jeju",
@@ -4090,16 +4090,6 @@
     "lng": -78.6423077
   },
   {
-    "name": "Death & Taxes",
-    "cuisine": "American",
-    "neighborhood": "Raleigh",
-    "city": "Raleigh",
-    "description": "This restaurant, from renowned chef Ashley Christensen, is dedicated to the technique of cooking with wood fire. You can find a delicious wood-fired steak, of course; but much of the menu showcases the element of fire in more subtle ways. Don't miss dishes like roasted oysters with preserved lemon and chili butter; rabbit cotechino with embered kale relish, mustard frills, smoked rabbit jus; and luxurious pastas like the buttery agnolotti with grilled maitake, chèvre, lemon thyme.The space itself is sophisticated and sleek, and full of character. The building was established in 1907 and has formerly housed a funeral home and a bank (the restaurant's name is a hat tip to these former tenants). Don't miss the beverage program, including the extensive wine list. The wine cellar is housed in a former bank vault in the basement.",
-    "url": "https://www.opentable.com/r/death-and-taxes-raleigh",
-    "lat": 35.7782232,
-    "lng": -78.6404347
-  },
-  {
     "name": "La Terrazza",
     "cuisine": "Mediterranean",
     "neighborhood": "Raleigh",
@@ -4108,6 +4098,16 @@
     "url": "https://www.opentable.com/r/la-terrazza-raleigh",
     "lat": 37.7566965,
     "lng": -81.1712222
+  },
+  {
+    "name": "Death & Taxes",
+    "cuisine": "American",
+    "neighborhood": "Raleigh",
+    "city": "Raleigh",
+    "description": "This restaurant, from renowned chef Ashley Christensen, is dedicated to the technique of cooking with wood fire. You can find a delicious wood-fired steak, of course; but much of the menu showcases the element of fire in more subtle ways. Don't miss dishes like roasted oysters with preserved lemon and chili butter; rabbit cotechino with embered kale relish, mustard frills, smoked rabbit jus; and luxurious pastas like the buttery agnolotti with grilled maitake, chèvre, lemon thyme.The space itself is sophisticated and sleek, and full of character. The building was established in 1907 and has formerly housed a funeral home and a bank (the restaurant's name is a hat tip to these former tenants). Don't miss the beverage program, including the extensive wine list. The wine cellar is housed in a former bank vault in the basement.",
+    "url": "https://www.opentable.com/r/death-and-taxes-raleigh",
+    "lat": 35.7782232,
+    "lng": -78.6404347
   },
   {
     "name": "Crawford & Son",
@@ -4260,22 +4260,22 @@
     "lng": -98.4793054
   },
   {
-    "name": "Nicosi",
-    "cuisine": "Dessert",
-    "neighborhood": "Downtown",
-    "city": "San Antonio",
-    "description": "At most restaurants, the pastry chef must wait until the end of the meal to show off their craft.  At Nicosi, Chef Tavel Bristol Joseph and his team make dessert the beginning, the middle, and the end of the meal!Nestled within the Pullman Market in San Antonio's Pearl District, the intimate 20-seat restaurant closes off the outside world in lush velvet curtain lined room and presents 'dessert for dinner' as theater.  Guests sit communally around the kitchen-stage while chefs execute a carefully curated dessert-only experience.  But, this isn't a stuffy museum exhibition, guests are invited to engage with the chefs and other guests for a truly immersive experience.  The imaginative and whimsical dishes lead guests through four acts of dessert guided by the taste profiles of acid, umami, bitter, and sweet, ensuring you leave delighted. The menu price also includes artfully crafted beverage pairings that compliment each course.In 2025 Nicosi was awarded one Michelin star.",
-    "url": "https://www.opentable.com/r/nicosi-san-antonio",
-    "lat": 29.4257188,
-    "lng": -98.4892023
-  },
-  {
     "name": "Isidore",
     "cuisine": "Farm-to-table",
     "neighborhood": "Downtown",
     "city": "San Antonio",
     "description": "Join us for dinner, as we showcase the bounty of Texas. This ever-changing menu will highlight the best of the season and work closely to reflect the treasures within the market. Isidore will have a robust wine list and intimate décor, making it the perfect space to celebrate.For parties over 6, please email info@isidoreatx.com",
     "url": "https://www.opentable.com/r/isidore-san-antonio",
+    "lat": 29.4257188,
+    "lng": -98.4892023
+  },
+  {
+    "name": "Nicosi",
+    "cuisine": "Dessert",
+    "neighborhood": "Downtown",
+    "city": "San Antonio",
+    "description": "At most restaurants, the pastry chef must wait until the end of the meal to show off their craft.  At Nicosi, Chef Tavel Bristol Joseph and his team make dessert the beginning, the middle, and the end of the meal!Nestled within the Pullman Market in San Antonio's Pearl District, the intimate 20-seat restaurant closes off the outside world in lush velvet curtain lined room and presents 'dessert for dinner' as theater.  Guests sit communally around the kitchen-stage while chefs execute a carefully curated dessert-only experience.  But, this isn't a stuffy museum exhibition, guests are invited to engage with the chefs and other guests for a truly immersive experience.  The imaginative and whimsical dishes lead guests through four acts of dessert guided by the taste profiles of acid, umami, bitter, and sweet, ensuring you leave delighted. The menu price also includes artfully crafted beverage pairings that compliment each course.In 2025 Nicosi was awarded one Michelin star.",
+    "url": "https://www.opentable.com/r/nicosi-san-antonio",
     "lat": 29.4257188,
     "lng": -98.4892023
   },
@@ -4320,16 +4320,6 @@
     "lng": -117.1709958
   },
   {
-    "name": "Marisi",
-    "cuisine": "Italian",
-    "neighborhood": "La Jolla",
-    "city": "San Diego",
-    "description": "Discovering Italy by way of La Jolla, Marisi focuses on Italian hearth cooking with an emphasis on handmade pastas, fine wine and classic cocktails. The menu celebrates the rich diversity of cuisine from across Italy, fashioned in a time-honored tradition of handmade all day, every day. A dream that lives between the Italian and La Jolla coasts, suspended between tides instead of time — a mood more than a plot. A visit that feels a lot like coming home, if home was a warm, charming villa off the Amalfi coast. Marisi is a taste of something you want to remember. We hope you love it. Live Music from 11AM-2PM every Sunday.",
-    "url": "https://www.opentable.com/r/marisi-la-jolla",
-    "lat": 32.8470859,
-    "lng": -117.273519
-  },
-  {
     "name": "Juniper & Ivy",
     "cuisine": "Farm-to-table",
     "neighborhood": "Little Italy",
@@ -4338,6 +4328,16 @@
     "url": "https://www.opentable.com/r/juniper-and-ivy-san-diego",
     "lat": 32.7275261,
     "lng": -117.1711882
+  },
+  {
+    "name": "Marisi",
+    "cuisine": "Italian",
+    "neighborhood": "La Jolla",
+    "city": "San Diego",
+    "description": "Discovering Italy by way of La Jolla, Marisi focuses on Italian hearth cooking with an emphasis on handmade pastas, fine wine and classic cocktails. The menu celebrates the rich diversity of cuisine from across Italy, fashioned in a time-honored tradition of handmade all day, every day. A dream that lives between the Italian and La Jolla coasts, suspended between tides instead of time — a mood more than a plot. A visit that feels a lot like coming home, if home was a warm, charming villa off the Amalfi coast. Marisi is a taste of something you want to remember. We hope you love it. Live Music from 11AM-2PM every Sunday.",
+    "url": "https://www.opentable.com/r/marisi-la-jolla",
+    "lat": 32.8470859,
+    "lng": -117.273519
   },
   {
     "name": "MOTHERSHIP",
@@ -4350,16 +4350,6 @@
     "lng": -117.1301564
   },
   {
-    "name": "The Marine Room",
-    "cuisine": "Seafood",
-    "neighborhood": "La Jolla",
-    "city": "San Diego",
-    "description": "Perched along the dramatic shoreline of La Jolla, The Marine Room delivers one of San Diego’s most iconic oceanfront dining experiences. Picture windows frame the ever-changing Pacific, where waves crash just beyond the glass, creating a mesmerizing, immersive backdrop. A destination for generations, this legacy restaurant blends timeless elegance with a fresh, coastal perspective, earning acclaim for its refined culinary program and intuitive service. Seasonal menus showcase the finest local ingredients, thoughtfully composed and beautifully presented. Whether for a leisurely sunset dinner or a spontaneous evening by the sea, The Marine Room embodies the spirit of coastal California dining at its most captivating—where flavor, atmosphere, and the rhythm of the ocean come together effortlessly.",
-    "url": "https://www.opentable.com/r/the-marine-room-la-jolla",
-    "lat": 32.8458529,
-    "lng": -117.2575702
-  },
-  {
     "name": "Island Prime",
     "cuisine": "Steakhouse",
     "neighborhood": "Downtown",
@@ -4368,6 +4358,16 @@
     "url": "https://www.opentable.com/r/island-prime-san-diego-4",
     "lat": 32.7089266,
     "lng": -117.1642635
+  },
+  {
+    "name": "The Marine Room",
+    "cuisine": "Seafood",
+    "neighborhood": "La Jolla",
+    "city": "San Diego",
+    "description": "Perched along the dramatic shoreline of La Jolla, The Marine Room delivers one of San Diego’s most iconic oceanfront dining experiences. Picture windows frame the ever-changing Pacific, where waves crash just beyond the glass, creating a mesmerizing, immersive backdrop. A destination for generations, this legacy restaurant blends timeless elegance with a fresh, coastal perspective, earning acclaim for its refined culinary program and intuitive service. Seasonal menus showcase the finest local ingredients, thoughtfully composed and beautifully presented. Whether for a leisurely sunset dinner or a spontaneous evening by the sea, The Marine Room embodies the spirit of coastal California dining at its most captivating—where flavor, atmosphere, and the rhythm of the ocean come together effortlessly.",
+    "url": "https://www.opentable.com/r/the-marine-room-la-jolla",
+    "lat": 32.8458529,
+    "lng": -117.2575702
   },
   {
     "name": "Paradisaea",
@@ -4490,16 +4490,6 @@
     "lng": -122.4009518
   },
   {
-    "name": "Angler San Francisco",
-    "cuisine": "American",
-    "neighborhood": "Financial District / Embarcadero",
-    "city": "San Francisco",
-    "description": "Angler is a seafood focused, Michelin-starred restaurant from Saison Hospitality on the Embarcadero waterfront with views of an expansive wood burning hearth and the San Francisco Bay. Led by Chef de Cuisine Joe Hou (NoMad, Per Se, Bird Dog, Le Fantastique, The Line Hotel), Angler’s sourcing is deliberate and seasonal. Every dish is touched by fire and intended to be shared, all complemented by an award-winning wine list.Angler serves lunch, dinner, happy hour, and a nightly Cook For You experience. Angler’s Game Room hosts frequent wine dinners and is available for private dining and events.**Please note that we are temporarily not offering patio seating.",
-    "url": "https://www.opentable.com/r/angler-san-francisco",
-    "lat": 37.793083,
-    "lng": -122.392177
-  },
-  {
     "name": "The Progress",
     "cuisine": "Contemporary American",
     "neighborhood": "Western Addition",
@@ -4508,6 +4498,16 @@
     "url": "https://www.opentable.com/r/the-progress-san-francisco-1",
     "lat": 37.779559,
     "lng": -122.42981
+  },
+  {
+    "name": "Angler San Francisco",
+    "cuisine": "American",
+    "neighborhood": "Financial District / Embarcadero",
+    "city": "San Francisco",
+    "description": "Angler is a seafood focused, Michelin-starred restaurant from Saison Hospitality on the Embarcadero waterfront with views of an expansive wood burning hearth and the San Francisco Bay. Led by Chef de Cuisine Joe Hou (NoMad, Per Se, Bird Dog, Le Fantastique, The Line Hotel), Angler’s sourcing is deliberate and seasonal. Every dish is touched by fire and intended to be shared, all complemented by an award-winning wine list.Angler serves lunch, dinner, happy hour, and a nightly Cook For You experience. Angler’s Game Room hosts frequent wine dinners and is available for private dining and events.**Please note that we are temporarily not offering patio seating.",
+    "url": "https://www.opentable.com/r/angler-san-francisco",
+    "lat": 37.793083,
+    "lng": -122.392177
   },
   {
     "name": "Dalida",
@@ -4540,6 +4540,26 @@
     "lng": null
   },
   {
+    "name": "Saison Wine Bar et Salon",
+    "cuisine": "Wine Bar",
+    "neighborhood": "SOMA",
+    "city": "San Francisco",
+    "description": "Saison Wine Bar invites wine lovers or anyone thirsty to enjoy a vast list curated by Mark Bright and our team of Sommeliers, complemented by French wine bar fare. Our Wine Spectator award-winning collection is available by the glass, flight, or bottle, showcasing benchmark as well as niche labels, with deep verticals and highly allocated bottles. Quite often, selections are featured by the glass not available anywhere else! Our food menu is designed for groups large and small to snack and savor. We also host winemaker events regularly and are proudly part of the Saison Hospitality family! We offer the choice of either plush banquette or bar seating by reservation, though walk-ins are always welcome. Our team is here to taste, chat, or simply pass the time over a delicious glass. Cheers!",
+    "url": "https://www.opentable.com/r/saison-wine-bar-et-salon",
+    "lat": 37.7808925,
+    "lng": -122.4009518
+  },
+  {
+    "name": "Saison",
+    "cuisine": "American",
+    "neighborhood": "SOMA",
+    "city": "San Francisco",
+    "description": "Saison is a two-Michelin starred, open wood fire restaurant under the leadership of Executive Chef Richard Lee, emphasizing the bounty of California’s evolving terroir and its incredible farmers, ranchers, and fishermen and women. Saison is driven by Lee’s dedication to purity and innovation, paired with a Grand Award-winning wine list, in a dynamic space where guest and team celebrate an intimate, culture-shifting experience. Chef Lee builds upon Saison’s formidable foundation, crafting nuanced flavors with intention, inspired by the culinary diversity of Northern California.Saison has one of the country’s largest and most remarkable selections of Old and New World wine, with a special emphasis on Burgundy. Established by Saison Hospitality co-founder and Saison Winery winemaker Mark Bright, the list is now curated by Beverage & Service Director Molly Greene.",
+    "url": "https://www.opentable.com/r/saison-san-francisco-2",
+    "lat": 37.7783062,
+    "lng": -122.3936992
+  },
+  {
     "name": "Ernest",
     "cuisine": "Californian",
     "neighborhood": "Mission District",
@@ -4550,14 +4570,14 @@
     "lng": -122.4195337
   },
   {
-    "name": "Saison Wine Bar et Salon",
-    "cuisine": "Wine Bar",
-    "neighborhood": "SOMA",
+    "name": "The Anchovy Bar",
+    "cuisine": "Seafood",
+    "neighborhood": "Western Addition",
     "city": "San Francisco",
-    "description": "Saison Wine Bar invites wine lovers or anyone thirsty to enjoy a vast list curated by Mark Bright and our team of Sommeliers, complemented by French wine bar fare. Our Wine Spectator award-winning collection is available by the glass, flight, or bottle, showcasing benchmark as well as niche labels, with deep verticals and highly allocated bottles. Quite often, selections are featured by the glass not available anywhere else! Our food menu is designed for groups large and small to snack and savor. We also host winemaker events regularly and are proudly part of the Saison Hospitality family! We offer the choice of either plush banquette or bar seating by reservation, though walk-ins are always welcome. Our team is here to taste, chat, or simply pass the time over a delicious glass. Cheers!",
-    "url": "https://www.opentable.com/r/saison-wine-bar-et-salon",
-    "lat": 37.7808925,
-    "lng": -122.4009518
+    "description": "From the team that brought you State Bird Provisions and The Progress, The Anchovy Bar is a wine and seafood bar that specializes in West Coast oysters, small fish and sustainably raised shellfish. We work with small producers that favor traditional and antique processes with origin stories that matter and inspire.",
+    "url": "https://www.opentable.com/r/the-anchovy-bar-san-francisco",
+    "lat": 37.779559,
+    "lng": -122.42981
   },
   {
     "name": "Californios",
@@ -4580,26 +4600,6 @@
     "lng": -122.4530266
   },
   {
-    "name": "Saison",
-    "cuisine": "American",
-    "neighborhood": "SOMA",
-    "city": "San Francisco",
-    "description": "Saison is a two-Michelin starred, open wood fire restaurant under the leadership of Executive Chef Richard Lee, emphasizing the bounty of California’s evolving terroir and its incredible farmers, ranchers, and fishermen and women. Saison is driven by Lee’s dedication to purity and innovation, paired with a Grand Award-winning wine list, in a dynamic space where guest and team celebrate an intimate, culture-shifting experience. Chef Lee builds upon Saison’s formidable foundation, crafting nuanced flavors with intention, inspired by the culinary diversity of Northern California.Saison has one of the country’s largest and most remarkable selections of Old and New World wine, with a special emphasis on Burgundy. Established by Saison Hospitality co-founder and Saison Winery winemaker Mark Bright, the list is now curated by Beverage & Service Director Molly Greene.",
-    "url": "https://www.opentable.com/r/saison-san-francisco-2",
-    "lat": 37.7783062,
-    "lng": -122.3936992
-  },
-  {
-    "name": "The Anchovy Bar",
-    "cuisine": "Seafood",
-    "neighborhood": "Western Addition",
-    "city": "San Francisco",
-    "description": "From the team that brought you State Bird Provisions and The Progress, The Anchovy Bar is a wine and seafood bar that specializes in West Coast oysters, small fish and sustainably raised shellfish. We work with small producers that favor traditional and antique processes with origin stories that matter and inspire.",
-    "url": "https://www.opentable.com/r/the-anchovy-bar-san-francisco",
-    "lat": 37.779559,
-    "lng": -122.42981
-  },
-  {
     "name": "Gary Danko",
     "cuisine": "Contemporary French / American",
     "neighborhood": "Fisherman's Wharf",
@@ -4620,16 +4620,6 @@
     "lng": -122.4322464
   },
   {
-    "name": "Hilda and Jesse",
-    "cuisine": "Contemporary American",
-    "neighborhood": "North Beach",
-    "city": "San Francisco",
-    "description": "Hilda and Jesse is a queer owned brunch, dinner and event space located in San Francisco’s North Beach, offering modern #funluxury. With twists on the typical, Hilda and Jesse delivers unique options infused with a playful touch. Created by Chef Ollie Liedags and Rachel Sillcocks, Hilda and Jesse offers an innovative and intentional menu that calls on a wide variety of inspirations. Initially born out of their popular Brunch for Dinner pop-ups, the menu has grown and evolved to include dinner as well as their popular brunch. Not bound by tradition, the menu showcases sweet and savory plays on classic dishes reimagined, made with impeccably sourced ingredients and fine dining technique.Hilda and Jesse was awarded 1 Michelin Star and the award for Outstanding Service in California in 2024 and was delighted to retain its star in 2025 and 2026.",
-    "url": "https://www.opentable.com/r/hilda-and-jesse-san-francisco",
-    "lat": 37.8001073,
-    "lng": -122.4109558
-  },
-  {
     "name": "Birdsong",
     "cuisine": "American",
     "neighborhood": "SOMA",
@@ -4638,6 +4628,16 @@
     "url": "https://www.opentable.com/r/birdsong-san-francisco",
     "lat": 37.7794363,
     "lng": -122.4104209
+  },
+  {
+    "name": "Hilda and Jesse",
+    "cuisine": "Contemporary American",
+    "neighborhood": "North Beach",
+    "city": "San Francisco",
+    "description": "Hilda and Jesse is a queer owned brunch, dinner and event space located in San Francisco’s North Beach, offering modern #funluxury. With twists on the typical, Hilda and Jesse delivers unique options infused with a playful touch. Created by Chef Ollie Liedags and Rachel Sillcocks, Hilda and Jesse offers an innovative and intentional menu that calls on a wide variety of inspirations. Initially born out of their popular Brunch for Dinner pop-ups, the menu has grown and evolved to include dinner as well as their popular brunch. Not bound by tradition, the menu showcases sweet and savory plays on classic dishes reimagined, made with impeccably sourced ingredients and fine dining technique.Hilda and Jesse was awarded 1 Michelin Star and the award for Outstanding Service in California in 2024 and was delighted to retain its star in 2025 and 2026.",
+    "url": "https://www.opentable.com/r/hilda-and-jesse-san-francisco",
+    "lat": 37.8001073,
+    "lng": -122.4109558
   },
   {
     "name": "Nisei",
@@ -4700,16 +4700,6 @@
     "lng": -122.449707
   },
   {
-    "name": "SingleThread Restaurant & Inn",
-    "cuisine": "Californian",
-    "neighborhood": "Healdsburg",
-    "city": "San Francisco",
-    "description": "In the heart of downtown Healdsburg, one of the country’s most accomplished chefs Kyle Connaughton, along with farmer and wife Katina Connaughton, host guests at SingleThread Farm-Restaurant-Inn, a 55-seat fine dining restaurant with five exclusive suites above the restaurant. The farm, located on 24 acres in the historic Dry Creek Valley, supplies vegetables, fruit, herbs, flowers and honey, to their restaurant. Guests of the restaurant are treated to a 10-course tasting menu, showcasing the seasonal bounty from the couple’s farm. SingleThread provides guests a bespoke hospitality experience in the center of Sonoma Wine Country.",
-    "url": "https://www.opentable.com/r/singlethreadfarms",
-    "lat": null,
-    "lng": null
-  },
-  {
     "name": "Mulvaney's B&L",
     "cuisine": "American",
     "neighborhood": "Sacramento",
@@ -4718,6 +4708,16 @@
     "url": "https://www.opentable.com/r/mulvaneys-b-and-l",
     "lat": 37.7929478,
     "lng": -122.409375
+  },
+  {
+    "name": "SingleThread Restaurant & Inn",
+    "cuisine": "Californian",
+    "neighborhood": "Healdsburg",
+    "city": "San Francisco",
+    "description": "In the heart of downtown Healdsburg, one of the country’s most accomplished chefs Kyle Connaughton, along with farmer and wife Katina Connaughton, host guests at SingleThread Farm-Restaurant-Inn, a 55-seat fine dining restaurant with five exclusive suites above the restaurant. The farm, located on 24 acres in the historic Dry Creek Valley, supplies vegetables, fruit, herbs, flowers and honey, to their restaurant. Guests of the restaurant are treated to a 10-course tasting menu, showcasing the seasonal bounty from the couple’s farm. SingleThread provides guests a bespoke hospitality experience in the center of Sonoma Wine Country.",
+    "url": "https://www.opentable.com/r/singlethreadfarms",
+    "lat": null,
+    "lng": null
   },
   {
     "name": "PRESS Restaurant",
@@ -5010,16 +5010,6 @@
     "lng": -77.0282196
   },
   {
-    "name": "Xiquet by Danny Lledó",
-    "cuisine": "Spanish",
-    "neighborhood": "Georgetown",
-    "city": "Washington Dc",
-    "description": "Xiquet (chee-KETT) by Chef Danny Lledó features a sought-after tasting menu showcasing the finest products from around the world served with warm, Mediterranean hospitality. Known as one of the best fine dining restaurants in Washington DC for its modern Spanish cuisine, Xiquet has held a MICHELIN Star since 2021 and earned MICHELIN’s Sommelier of the Year Award in 2022. In the same year, AAA honored Xiquet with the travel authority’s highest rating, making it the only Five Diamond restaurant currently in the city.  Recently, in 2023, the DC Restaurant Association awarded Xiquet with the RAMMY of Best Formal Fine Dining Restaurant of the Year.Please note that we do accept reservations for parties including 5 or more guests, however please contact us through email at info@xiquetdl.com and one of our sales managers will be in contact with you promptly to set your reservation up.",
-    "url": "https://www.opentable.com/r/xiquet-by-danny-lledo-washington",
-    "lat": 38.9051994,
-    "lng": -77.062785
-  },
-  {
     "name": "Elmina",
     "cuisine": "African",
     "neighborhood": "U Street Corridor",
@@ -5028,6 +5018,16 @@
     "url": "https://www.opentable.com/r/elmina-washington",
     "lat": 38.919541,
     "lng": -77.032207
+  },
+  {
+    "name": "Xiquet by Danny Lledó",
+    "cuisine": "Spanish",
+    "neighborhood": "Georgetown",
+    "city": "Washington Dc",
+    "description": "Xiquet (chee-KETT) by Chef Danny Lledó features a sought-after tasting menu showcasing the finest products from around the world served with warm, Mediterranean hospitality. Known as one of the best fine dining restaurants in Washington DC for its modern Spanish cuisine, Xiquet has held a MICHELIN Star since 2021 and earned MICHELIN’s Sommelier of the Year Award in 2022. In the same year, AAA honored Xiquet with the travel authority’s highest rating, making it the only Five Diamond restaurant currently in the city.  Recently, in 2023, the DC Restaurant Association awarded Xiquet with the RAMMY of Best Formal Fine Dining Restaurant of the Year.Please note that we do accept reservations for parties including 5 or more guests, however please contact us through email at info@xiquetdl.com and one of our sales managers will be in contact with you promptly to set your reservation up.",
+    "url": "https://www.opentable.com/r/xiquet-by-danny-lledo-washington",
+    "lat": 38.9051994,
+    "lng": -77.062785
   },
   {
     "name": "Causa",
@@ -5040,16 +5040,6 @@
     "lng": -77.0247508
   },
   {
-    "name": "Rye Bunny",
-    "cuisine": "Farm-to-table",
-    "neighborhood": "Adams Morgan",
-    "city": "Washington Dc",
-    "description": "Rye Bunny is the newest concept from husband-and-wife restaurateurs Jon Sybert and Jill Tyler, the team behind the Michelin-starred restaurant Tail Up Goat.Chef Sybert's menu showcases hyper-seasonal, craveable dishes with unexpected twists, shaped by relationships with Mid-Atlantic farmers and purveyors he's cultivated over two decades. Rye Bunny introduces a fresh model for hospitality in D.C. The restaurant will operate as a counter-service concept, allowing the team to rethink the traditional dining structure while maintaining the creativity and quality guests expect from the folks behind Tail Up Goat.Rye Bunny is focused on seasonal cooking, community, and sustainable hospitality, where exceptional ingredients, inventive dishes, and a welcoming atmosphere come together in a uniquely modern D.C. dining experience.While walk-ins take priority, two tables per night are available via OpenTable.",
-    "url": "https://www.opentable.com/r/rye-bunny-washington",
-    "lat": 38.9215002,
-    "lng": -77.0421992
-  },
-  {
     "name": "El Taller del Xiquet",
     "cuisine": "Spanish",
     "neighborhood": "Georgetown",
@@ -5058,6 +5048,16 @@
     "url": "https://www.opentable.com/r/el-estudio-xiquet-washington",
     "lat": 38.9051994,
     "lng": -77.062785
+  },
+  {
+    "name": "Rye Bunny",
+    "cuisine": "Farm-to-table",
+    "neighborhood": "Adams Morgan",
+    "city": "Washington Dc",
+    "description": "Rye Bunny is the newest concept from husband-and-wife restaurateurs Jon Sybert and Jill Tyler, the team behind the Michelin-starred restaurant Tail Up Goat.Chef Sybert's menu showcases hyper-seasonal, craveable dishes with unexpected twists, shaped by relationships with Mid-Atlantic farmers and purveyors he's cultivated over two decades. Rye Bunny introduces a fresh model for hospitality in D.C. The restaurant will operate as a counter-service concept, allowing the team to rethink the traditional dining structure while maintaining the creativity and quality guests expect from the folks behind Tail Up Goat.Rye Bunny is focused on seasonal cooking, community, and sustainable hospitality, where exceptional ingredients, inventive dishes, and a welcoming atmosphere come together in a uniquely modern D.C. dining experience.While walk-ins take priority, two tables per night are available via OpenTable.",
+    "url": "https://www.opentable.com/r/rye-bunny-washington",
+    "lat": 38.9215002,
+    "lng": -77.0421992
   },
   {
     "name": "Chai Pani",
